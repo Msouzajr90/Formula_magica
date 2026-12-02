@@ -273,6 +273,13 @@ def montar_carteira(params: C.Params, *, progresso=_nada, usar_cache: bool = Tru
     px = hist["preco"][[t for t in lista if t in hist["preco"].columns]]
     px = px[prices.tickers_validos(px)]
     rets = prices.retornos(px).tail(params.janela_retornos_dias)
+    # Uma série com erro do Yahoo envenena a covariância inteira: a de AZUL3
+    # em 2026 tinha variância de 10^10 e fazia o site desenhar a fronteira
+    # como um ponto só. Sai da otimização (continua no ranking), com o motivo.
+    suspeitas = prices.series_suspeitas(rets)
+    for t, motivo in suspeitas.items():
+        log.warning("%s fora da otimização: %s", t, motivo)
+    rets = rets.drop(columns=list(suspeitas))
 
     mu, cov = optimizer.estimar(rets, params.metodo_retorno, params.metodo_covariancia)
     fr = optimizer.fronteira_eficiente(
@@ -289,7 +296,8 @@ def montar_carteira(params: C.Params, *, progresso=_nada, usar_cache: bool = Tru
             "universo_bruto": len(universo),
             "aprovados_nos_filtros": len(aprovados),
             "rejeitados": len(rejeitados),
-            "com_serie_de_precos": int(px.shape[1]),
+            "com_serie_de_precos": int(rets.shape[1]),
+            "fora_da_otimizacao": {str(t).replace(".SA", ""): m for t, m in suspeitas.items()},
             "data_base_mediana": (str(pd.to_datetime(selec["DT_BASE"]).median().date())
                                   if "DT_BASE" in selec and len(selec) else None),
             "financeiras_na_carteira": int((selec.get("TIPO") == "financeira").sum())

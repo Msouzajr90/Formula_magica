@@ -417,6 +417,51 @@ def tickers_validos(precos: pd.DataFrame, min_pregoes: int = 120,
     return list(precos.columns[ok])
 
 
+# Retorno diário que nenhuma ação negociada de verdade tem: o Yahoo errou o
+# ajuste (grupamento, reestruturação) ou a cotação. AZUL3 em 2026: +4.499% em
+# 10/02 e +14.101.212% em 09/04, depois −100% em 20/04. Um papel assim leva a
+# variância a 10^10 e trava o otimizador inteiro, não só a própria posição.
+SALTO_MAXIMO = 2.0          # +200% num pregão
+QUEDA_MAXIMA = -0.9         # −90% num pregão
+# Preço parado: o Yahoo para de atualizar e depois salta de uma vez. Na série
+# de retornos isso vira uma fila de zeros e um pulo que junta o período —
+# variância e correlação desse trecho não existem. Mesma regra da aba ETFs.
+LACUNA_MINIMA = 10
+
+
+def series_suspeitas(rets: pd.DataFrame) -> dict[str, str]:
+    """Papéis cuja série de retornos não serve para estimar média e covariância.
+
+    Zeros no COMEÇO da série não contam: são o período antes da estreia na
+    bolsa, que `retornos()` preenche com zero e `tickers_validos` já limita.
+    Devolve {ticker: motivo}.
+    """
+    fora: dict[str, str] = {}
+    for c in rets.columns:
+        x = rets[c].to_numpy(dtype=float)
+        x = np.nan_to_num(x, nan=0.0)
+        ruins = np.flatnonzero((x >= SALTO_MAXIMO) | (x <= QUEDA_MAXIMA))
+        if len(ruins):
+            k = ruins[0]
+            fora[c] = (f"retorno impossível em {rets.index[k]:%d/%m/%Y} ({x[k]:+.0%}): "
+                       "erro de ajuste ou de cotação no Yahoo")
+            continue
+        nz = np.flatnonzero(x != 0)
+        if not len(nz):
+            fora[c] = "preço parado na janela inteira"
+            continue
+        zero = np.concatenate([[0], (x[nz[0]:] == 0).astype(int), [0]])
+        d = np.diff(zero)
+        ini, fim = np.flatnonzero(d == 1), np.flatnonzero(d == -1)
+        longas = [(a, b) for a, b in zip(ini, fim) if b - a >= LACUNA_MINIMA]
+        if longas:
+            a, b = longas[0]
+            i0 = nz[0] + a
+            fora[c] = (f"preço parado {b - a} pregões seguidos a partir de "
+                       f"{rets.index[i0]:%d/%m/%Y} (cotação não atualizada no Yahoo)")
+    return fora
+
+
 def retornos(precos: pd.DataFrame, *, log_ret: bool = False) -> pd.DataFrame:
     px = precos.ffill()
     r = np.log(px).diff() if log_ret else px.pct_change()

@@ -16,6 +16,10 @@ from pathlib import Path
 
 MIN_EMPRESAS = 15
 MIN_COM_PRECO = 10
+# Limites de sanidade das estatísticas do Markowitz (anuais). Nenhuma ação
+# real fica perto disso numa janela de um ano; quem passa é erro de dado.
+MU_MAXIMO = 10.0      # 1.000% ao ano de retorno esperado, em módulo
+VOL_MAXIMA = 3.0      # 300% ao ano de volatilidade
 
 
 def main() -> int:
@@ -54,6 +58,19 @@ def main() -> int:
     cov = (d.get("estatisticas") or {}).get("cov") or []
     if cov and len(cov) != len(tickers):
         problemas.append("matriz de covariancia com tamanho incompativel")
+
+    # Estatística absurda trava o Markowitz do site inteiro (AZUL3, 12/2026:
+    # volatilidade de 14 milhões por cento e a fronteira virou um ponto só).
+    mu = (d.get("estatisticas") or {}).get("mu") or []
+    absurdas = []
+    for i, t in enumerate(tickers):
+        m = mu[i] if i < len(mu) else None
+        v = cov[i][i] if i < len(cov) and i < len(cov[i]) else None
+        vol = v ** 0.5 if isinstance(v, (int, float)) and v >= 0 else None
+        if m is None or vol is None or abs(m) > MU_MAXIMO or vol > VOL_MAXIMA:
+            absurdas.append(f"{t} (retorno {m}, vol {vol})")
+    if absurdas:
+        problemas.append("estatisticas absurdas, provavel erro do Yahoo: " + ", ".join(absurdas[:5]))
 
     sem_preco = [e.get("ticker") for e in empresas[:30] if not e.get("preco")]
     if len(sem_preco) > 10:

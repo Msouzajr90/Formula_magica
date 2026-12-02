@@ -43,8 +43,11 @@ function mulMatVec(S, w) {
 const dot = (a, b) => { let s = 0; for (let i = 0; i < a.length; i++) s += a[i] * b[i]; return s; };
 
 /** Minimiza  w'Σw − lambda·w'μ  sujeito a soma=1 e 0<=w<=cap.
- *  Gradiente projetado com passo fixo 1/L, L estimado por Gershgorin. */
-function otimizar(S, mu, cap, lambda, iteracoes = 900) {
+ *  Gradiente projetado com passo fixo 1/L, L estimado por Gershgorin.
+ *  Sem `w0`: parte de pesos iguais (a versão original, que a Simulação
+ *  confere contra a dela). Com `w0`: FISTA (Nesterov) partindo de w0, com
+ *  reinício adaptativo — é o que a fronteira usa, de um ponto para o vizinho. */
+function otimizar(S, mu, cap, lambda, iteracoes = 900, w0 = null) {
   const n = mu.length;
   if (n === 0) return new Float64Array(0);
   if (n === 1) return Float64Array.from([1]);
@@ -57,47 +60,165 @@ function otimizar(S, mu, cap, lambda, iteracoes = 900) {
   }
   const passo = 1 / (2 * L + 1e-12);
 
-  let w = new Float64Array(n).fill(1 / n);
-  for (let k = 0; k < iteracoes; k++) {
-    const Sw = mulMatVec(S, w), y = new Float64Array(n);
-    for (let i = 0; i < n; i++) y[i] = w[i] - passo * (2 * Sw[i] - lambda * mu[i]);
-    const novo = projetar(y, cap);
-    let dif = 0;
-    for (let i = 0; i < n; i++) dif += Math.abs(novo[i] - w[i]);
-    w = novo;
-    if (dif < 1e-10) break;
+  if (!w0) {
+    let w = new Float64Array(n).fill(1 / n);
+    for (let k = 0; k < iteracoes; k++) {
+      const Sw = mulMatVec(S, w), y = new Float64Array(n);
+      for (let i = 0; i < n; i++) y[i] = w[i] - passo * (2 * Sw[i] - lambda * mu[i]);
+      const novo = projetar(y, cap);
+      let dif = 0;
+      for (let i = 0; i < n; i++) dif += Math.abs(novo[i] - w[i]);
+      w = novo;
+      if (dif < 1e-10) break;
+    }
+    return w;
   }
-  return w;
+  let x = projetar(Float64Array.from(w0), cap), y = x, t = 1;
+  const z = new Float64Array(n);
+  for (let k = 0; k < iteracoes; k++) {
+    const Sy = mulMatVec(S, y);
+    for (let i = 0; i < n; i++) z[i] = y[i] - passo * (2 * Sy[i] - lambda * mu[i]);
+    const xn = projetar(z, cap);
+    let dif = 0, subida = 0;
+    for (let i = 0; i < n; i++) {
+      const d = xn[i] - x[i];
+      dif += Math.abs(d);
+      subida += (2 * Sy[i] - lambda * mu[i]) * d;
+    }
+    if (dif < 1e-10) { x = xn; break; }
+    const tn = (1 + Math.sqrt(1 + 4 * t * t)) / 2;
+    if (subida > 0) { y = xn; t = 1; }                    // reinício adaptativo
+    else {
+      const yy = new Float64Array(n), f = (t - 1) / tn;
+      for (let i = 0; i < n; i++) yy[i] = xn[i] + f * (xn[i] - x[i]);
+      y = yy; t = tn;
+    }
+    x = xn;
+  }
+  return x;
 }
 
 const risco = (S, w) => Math.sqrt(Math.max(dot(w, mulMatVec(S, w)), 0));
 
-/** Traça a fronteira variando lambda; devolve pontos únicos ordenados por risco. */
-function fronteira(S, mu, cap, pontos = 20, nLambdas = 60, iteracoes = 900) {
-  const escala = Math.max(...mu.map(Math.abs)) || 1;
-  const lambdas = [0];
-  const passoL = Math.pow(1.28, 60 / nLambdas);
-  for (let k = 0; k < nLambdas; k++) lambdas.push(Math.pow(passoL, k) * 1e-3 / escala);
-
-  const bruto = [];
-  for (const lam of lambdas) {
-    const w = otimizar(S, mu, cap, lam, iteracoes);
-    bruto.push({ w, ret: dot(w, mu), vol: risco(S, w) });
+/** Carteira de retorno máximo com teto por ativo: enche os de maior retorno
+ *  esperado até o teto, na ordem. É a ponta de cima da fronteira (a mesma do
+ *  `fronteira_eficiente` do Python). */
+function carteiraRetornoMaximo(mu, cap) {
+  const n = mu.length, w = new Float64Array(n);
+  if (!n) return w;
+  const teto = Math.max(cap, 1 / n);
+  const ordem = Array.from(mu.keys()).sort((a, b) => mu[b] - mu[a]);
+  let resta = 1;
+  for (const i of ordem) {
+    const a = Math.min(teto, resta);
+    w[i] = a; resta -= a;
+    if (resta <= 1e-12) break;
   }
-  bruto.sort((a, b) => a.vol - b.vol);
+  return w;
+}
 
-  // remove duplicatas e pontos dominados (mesmo risco, retorno menor)
+/**
+ * Fronteira eficiente por RETORNO-ALVO, como no Python: `pontos` carteiras com
+ * retornos igualmente espaçados entre a de mínima variância e a de retorno
+ * máximo. Cada alvo é atingido procurando, por bissecção, o lambda de
+ *   min w'Σw − lambda·w'μ
+ * cujo retorno bate com o alvo (o retorno da solução cresce com lambda).
+ *
+ * A versão anterior varria uma grade fixa de lambdas escalada por max|μ| e
+ * resolvia cada uma com 900 passos partindo de pesos iguais. Com um papel de
+ * dado errado na carteira (AZUL3: volatilidade de 14 milhões por cento), o
+ * passo 1/L ficava ~1e-11, nenhum lambda saía do ponto de partida e a
+ * "fronteira" virava uma carteira só. E mesmo com dado bom a grade não sabia
+ * onde estava a curva: os pontos se amontoavam nas pontas.
+ */
+function fronteira(S, mu, cap, pontos = 20, opts = {}) {
+  const n = mu.length;
+  const iter = opts.iteracoes || 3000;
+  if (n === 0) return [];
+  const ponto = (w) => ({ w, ret: dot(w, mu), vol: risco(S, w) });
+  const wMin = otimizar(S, mu, cap, 0, iter, new Float64Array(n).fill(1 / n));
+  const pMin = ponto(wMin);
+  const pMax = ponto(carteiraRetornoMaximo(mu, cap));
+  const faixa = pMax.ret - pMin.ret;
+  if (n === 1 || pontos < 2 || !(faixa > 1e-9)) return [pMin];
+
+  // Escala de lambda em que retorno e variância pesam o mesmo: L/max|μ|.
+  let L = 0;
+  for (let i = 0; i < n; i++) { let s = 0; for (let j = 0; j < n; j++) s += Math.abs(S[i][j]); L = Math.max(L, s); }
+  const escala = 2 * L / (Math.max(...mu.map(Math.abs)) || 1);
+
+  // grade geométrica: ret(lambda) cresce; guarda as soluções para partir delas
+  const grade = [{ lam: 0, w: wMin, ret: pMin.ret }];
+  let lam = escala * 1e-3;
+  for (let k = 0; k < 40; k++, lam *= 4) {
+    const w = otimizar(S, mu, cap, lam, iter, grade[grade.length - 1].w);
+    const r = dot(w, mu);
+    grade.push({ lam, w, ret: r });
+    if (r >= pMax.ret - 1e-6 * faixa) break;
+  }
+
+  // Cada alvo: falsa posição (Illinois) entre os dois vizinhos da grade —
+  // converge em poucas iterações porque ret(lambda) é suave por trechos.
+  const tol = 1e-5 * faixa;
+  // opts.somente = k: só a carteira k (o backtest precisa de uma por data)
+  const so = Number.isInteger(opts.somente) ? Math.min(Math.max(opts.somente, 0), pontos - 1) : null;
+  if (so === 0) return [pMin];
+  if (so === pontos - 1) return [pMax];
+  const out = [pMin];
+  for (let k = so ?? 1; k < (so == null ? pontos - 1 : so + 1); k++) {
+    const alvo = pMin.ret + (k / (pontos - 1)) * faixa;
+    let a = 0;
+    while (a + 1 < grade.length - 1 && grade[a + 1].ret < alvo) a++;
+    let lo = grade[a], hi = grade[a + 1] || grade[a];
+    let melhor = Math.abs(lo.ret - alvo) < Math.abs(hi.ret - alvo) ? lo : hi;
+    let fLo = lo.ret - alvo, fHi = hi.ret - alvo, lado = 0;
+    for (let b = 0; b < 40 && Math.abs(melhor.ret - alvo) > tol && hi.lam > lo.lam; b++) {
+      let m = fHi > fLo ? lo.lam - fLo * (hi.lam - lo.lam) / (fHi - fLo) : (lo.lam + hi.lam) / 2;
+      if (!(m > lo.lam && m < hi.lam)) m = (lo.lam + hi.lam) / 2;
+      const w = otimizar(S, mu, cap, m, iter, melhor.w);
+      const c = { lam: m, w, ret: dot(w, mu) };
+      const fc = c.ret - alvo;
+      if (fc < 0) { lo = c; fLo = fc; if (lado === -1) fHi /= 2; lado = -1; }
+      else { hi = c; fHi = fc; if (lado === 1) fLo /= 2; lado = 1; }
+      if (Math.abs(fc) < Math.abs(melhor.ret - alvo)) melhor = c;
+    }
+    out.push(ponto(melhor.w));
+  }
+  if (so != null) return [out[out.length - 1]];
+  out.push(pMax);
+
+  // A ponta de baixo da curva (abaixo da mínima variância) não é eficiente e
+  // não entra; entre alvos, um ponto que não melhora o retorno é repetição.
   const limpo = [];
-  for (const p of bruto) {
-    const ult = limpo[limpo.length - 1];
-    if (ult && p.vol - ult.vol < 1e-5) { if (p.ret > ult.ret) limpo[limpo.length - 1] = p; continue; }
-    if (ult && p.ret <= ult.ret + 1e-9) continue;
+  for (const p of out) {
+    const u = limpo[limpo.length - 1];
+    if (u && p.ret <= u.ret + 1e-9 * Math.max(1, Math.abs(u.ret))) continue;
     limpo.push(p);
   }
-  if (limpo.length <= pontos) return limpo;
-  const passo = (limpo.length - 1) / (pontos - 1);
-  return Array.from({ length: pontos }, (_, i) => limpo[Math.round(i * passo)]);
+  return limpo;
 }
+
+// ---------------------------------------------------------------------------
+// Séries que não servem para estimar (as mesmas regras de
+// magicb3/prices.series_suspeitas): retorno impossível num pregão, ou preço
+// parado 10+ pregões seguidos depois da estreia. Zeros do começo são o
+// período antes da listagem e não contam.
+// ---------------------------------------------------------------------------
+const SALTO_MAXIMO = 2.0, QUEDA_MAXIMA = -0.9, LACUNA_MINIMA = 10;
+
+function motivoSuspeita(x) {
+  let primeiro = -1, zeros = 0;
+  for (let i = 0; i < x.length; i++) {
+    const v = x[i] || 0;
+    if (v >= SALTO_MAXIMO || v <= QUEDA_MAXIMA) return `retorno impossível num pregão (${(v * 100).toFixed(0)}%)`;
+    if (v !== 0) { if (primeiro < 0) primeiro = i; zeros = 0; }
+    else if (primeiro >= 0 && ++zeros >= LACUNA_MINIMA) return `preço parado ${LACUNA_MINIMA}+ pregões seguidos`;
+  }
+  return primeiro < 0 ? 'preço parado na janela inteira' : null;
+}
+
+// Estatística que nenhuma ação real tem numa janela de um ano (anual).
+const MU_ABSURDO = 10, VOL_ABSURDA = 3;
 
 // ===========================================================================
 // Estimadores — portados de magicb3/optimizer.py e conferidos contra ele
@@ -456,14 +577,23 @@ function rodarBacktest(H, cfg) {
     const escolhidas = [...op.slice(0, cfg.n - vf - vu), ...fin.slice(0, vf),
                         ...uti.slice(0, vu)];
 
-    // só entram papéis com série suficiente na janela anterior à compra
+    // só entram papéis com série suficiente na janela anterior à compra.
+    // O historico.json preenche com 0 (não null) os dias antes da estreia na
+    // bolsa: o "visto" conta a partir do primeiro retorno diferente de zero,
+    // senão um papel listado há dois meses passava com 252 dias "de dado".
     const nomes = [], colunas = [];
     for (const a of escolhidas) {
       const s = serie(a.t);
       if (!s) continue;
+      let i1 = j0;
+      while (i1 < ini && !s[i1]) i1++;
       let vistos = 0;
-      for (let i = j0; i < ini; i++) if (s[i] !== null && s[i] !== undefined) vistos++;
+      for (let i = i1; i < ini; i++) if (s[i] !== null && s[i] !== undefined) vistos++;
       if (vistos < Math.min(120, (ini - j0) * 0.8)) continue;
+      const janelaX = [];
+      for (let i = j0; i < ini; i++) janelaX.push((s[i] ?? 0) / esc);
+      const motivo = motivoSuspeita(janelaX);
+      if (motivo) { registro.push(`${reb.data}: ${a.t} fora — ${motivo}`); continue; }
       nomes.push(a.t); colunas.push(s);
     }
     if (nomes.length < 3) { registro.push(`${reb.data}: menos de 3 papéis com histórico`); continue; }
@@ -474,9 +604,9 @@ function rodarBacktest(H, cfg) {
 
     const S = covLedoitWolf(X), mu = muEwma(X);
     // fronteira reduzida: o backtest roda a cada mudança de controle
-    const fr = fronteira(S, mu, cfg.cap, 20, 16, 300);
-    const k = Math.min(cfg.perfil, fr.length - 1);
-    let w = Array.from(fr[k].w);
+    // só a carteira do perfil escolhido: o mesmo alvo de retorno da tela
+    // principal (k-ésimo de 20 entre a mínima variância e o retorno máximo)
+    let w = Array.from(fronteira(S, mu, cfg.cap, 20, { somente: cfg.perfil })[0].w);
     const somaW = w.reduce((a, b) => a + b, 0) || 1;
     w = w.map(v => (v / somaW >= 0.005 ? v / somaW : 0));
     const s2 = w.reduce((a, b) => a + b, 0) || 1;
@@ -559,6 +689,8 @@ let idx = new Map();               // ticker -> empresa
 // Quem tem série de preços (e portanto entra na otimização). O arquivo traz o
 // ranking inteiro, mas o histórico só das primeiras de cada grupo.
 let comSerie = new Set();
+let foraOtim = new Map();   // ticker -> por que a série não entra no Markowitz
+const escHtml = (t) => String(t ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 let estado = { n: 30, cap: 0.15, perfil: 0, capital: 100000, unico: true,
                vagasFin: 0, vagasUti: 0, btAnos: 5, btFreq: 'anual',
                mostrar: 0, busca: '' };   // mostrar: 0 = todas
@@ -609,7 +741,14 @@ function calcular() {
                                   estado.vagasUti);
   const sel = escolhidas;
   const pos = new Map(D.estatisticas.tickers.map((t, i) => [t, i]));
-  const ids = sel.map(e => pos.get(e.ticker)).filter(i => i !== undefined);
+  // Defesa contra arquivo antigo ou erro novo do Yahoo: estatística absurda
+  // não entra (o robô já barra isso; ver validar_dados.py).
+  const sana = (i) => {
+    const m = D.estatisticas.mu[i], v = D.estatisticas.cov[i]?.[i];
+    return Number.isFinite(m) && Number.isFinite(v) && v >= 0
+      && Math.abs(m) <= MU_ABSURDO && Math.sqrt(v) <= VOL_ABSURDA;
+  };
+  const ids = sel.map(e => pos.get(e.ticker)).filter(i => i !== undefined && sana(i));
 
   const mu = ids.map(i => D.estatisticas.mu[i] ?? 0);
   const S = ids.map(i => ids.map(j => D.estatisticas.cov[i][j] ?? 0));
@@ -711,7 +850,7 @@ function render() {
     const fora = !comSerie.has(e.ticker);
     const rot = rotulos(e.tipo);
     return `<tr${dentro ? ' style="background:color-mix(in srgb, var(--s1) 7%, transparent)"' : ''}${
-      fora ? ' class="fora" title="Abaixo do corte do grupo: fora da otimização"' : ''}>
+      fora ? ` class="fora" title="${escHtml(foraOtim.get(e.ticker) || 'Abaixo do corte do grupo: fora da otimização')}"` : ''}>
       <td class="l num muted">${posDe.get(e.ticker)}${ehFin(e) ? ' <span class="tag">fin</span>' : ''}${
         e.concessao ? ' <span class="tag" title="Concessionária: intangível (a concessão) somado ao capital do ROIC">conc</span>' : ''}</td>
       <td class="l tk" title="${rot.q} / ${rot.p} · clique para o histórico de P/VP"><a class="tk-link"
@@ -870,7 +1009,24 @@ async function iniciar() {
   }
 
   idx = new Map(D.empresas.map(e => [e.ticker, e]));
-  comSerie = new Set((D.estatisticas && D.estatisticas.tickers) || []);
+  // Fora da otimização com motivo: o que o robô barrou (estatisticas.fora) e,
+  // por precaução, o que chegou com estatística absurda num arquivo antigo.
+  const est = D.estatisticas || { tickers: [], mu: [], cov: [] };
+  foraOtim = new Map(Object.entries(est.fora || {}));
+  est.tickers.forEach((t, i) => {
+    const m = est.mu[i], v = est.cov[i]?.[i];
+    if (!(Number.isFinite(m) && Number.isFinite(v) && v >= 0 && Math.abs(m) <= MU_ABSURDO
+          && Math.sqrt(v) <= VOL_ABSURDA))
+      foraOtim.set(t, 'estatística absurda na série de preços (erro de dado do Yahoo)');
+  });
+  comSerie = new Set(est.tickers.filter(t => !foraOtim.has(t)));
+  if (foraOtim.size) {
+    const nota = el('rkSuspeitas');
+    nota.innerHTML = '<b>Fora da otimização por defeito na série de preços:</b> ' +
+      [...foraOtim].map(([t, m]) => `${escHtml(t)} — ${escHtml(m)}`).join('; ') +
+      '. Elas continuam no ranking, mas sem retorno e risco confiáveis não entram no Markowitz.';
+    nota.classList.remove('hidden');
+  }
   el('stamp').textContent = D.meta.geradoEm;
   // Uma linha cinza ao lado da data não é aviso suficiente para uma tela que
   // imprime ordem de compra com quantidade e valor em reais. Se os números

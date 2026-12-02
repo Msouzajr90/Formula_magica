@@ -3,7 +3,8 @@
  * Motor[fn](...args) e escreve o resultado no stdout. Float64Array vira lista.
  *
  * `fn: "otimizar_appjs"` roda o `otimizar` do app.js (a aba de ações), para
- * garantir que a cópia do motor não se afastou do original.
+ * garantir que a cópia do motor não se afastou do original. `fn: "appjs:X"`
+ * roda a função X do app.js (fronteira, motivoSuspeita, …).
  */
 import { readFileSync } from 'node:fs';
 import { createRequire } from 'node:module';
@@ -36,8 +37,8 @@ function appjs() {
     addEventListener() {}, innerWidth: 1200, location: { search: '', hash: '' },
     Intl, Math, JSON, Set, Map, Float64Array, Array, Object, console, setTimeout, clearTimeout,
   });
-  runInContext(fonte + '\n;globalThis.__otimizar = otimizar;', ctx);
-  return ctx.__otimizar;
+  runInContext(fonte + '\n;globalThis.__app = { otimizar, fronteira, motivoSuspeita, carteiraRetornoMaximo };', ctx);
+  return ctx.__app;
 }
 
 const simples = (v) => JSON.parse(JSON.stringify(v, (k, x) =>
@@ -49,7 +50,8 @@ process.stdin.on('data', (c) => { entrada += c; });
 process.stdin.on('end', () => {
   const { fn, args } = JSON.parse(entrada);
   let r;
-  if (fn === 'otimizar_appjs') r = appjs()(...args);
+  if (fn === 'otimizar_appjs') r = appjs().otimizar(...args);
+  else if (fn.startsWith('appjs:')) r = appjs()[fn.slice(6)](...args);
   else r = Motor[fn](...args);
   process.stdout.write(JSON.stringify(simples(r)));
 });

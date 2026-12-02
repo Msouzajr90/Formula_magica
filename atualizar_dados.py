@@ -143,13 +143,16 @@ def montar_json(res, params: C.Params, pool: int,
             "vagasUtilidades": utilidades_padrao,
             "utilidadesNoArquivo": params.vagas_utilidades,
             "diagnostico": {k: (str(v) if not isinstance(v, (int, float, type(None))) else v)
-                            for k, v in res.diagnostico.items()},
+                            for k, v in res.diagnostico.items()
+                            if k != "fora_da_otimizacao"},
         },
         "empresas": empresas,
         "estatisticas": {
             "tickers": [t.replace(".SA", "") for t in tickers],
             "mu": [_num(v) for v in mu.to_numpy()],
             "cov": [[_num(v) for v in linha] for linha in cov.to_numpy()],
+            # selecionadas que ficaram fora da otimização, e por quê
+            "fora": dict(res.diagnostico.get("fora_da_otimizacao") or {}),
         },
         "excluidas": excluidas,
     }
