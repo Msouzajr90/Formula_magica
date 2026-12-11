@@ -1,6 +1,6 @@
 {
  "v": 1,
- "geradoEm": "2026-12-11 11:13",
+ "geradoEm": "2026-12-11 15:49",
  "demo": false,
  "escala": 1000000,
  "corteLiquidez": 1000000.0,
@@ -18,7 +18,7 @@
    "nome": "CDI",
    "arquivo": "_CDI.json",
    "i0": 1,
-   "n": 4198,
+   "n": 4199,
    "esc": 100000000
   }
  },
@@ -4495,6 +4495,16 @@
    "neg": 1.0
   },
   {
+   "t": "TPIS3",
+   "nome": "TPI - TRIUNFO PARTICIP. E INVEST. S.A.",
+   "classe": "acao",
+   "i0": 1,
+   "n": 4199,
+   "liqMax": 18918834,
+   "liq": 1050161,
+   "neg": 1.0
+  },
+  {
    "t": "TRBL11",
    "nome": "TELLUS RIO BRAVO RENDA LOGISTICA FII DE RESP LTDA",
    "classe": "fii",
@@ -6895,6 +6905,16 @@
   "TOTS4": {
    "liqMax": null,
    "em": "2026-12-03",
+   "motivo": "sem cotação"
+  },
+  "TPIS11": {
+   "liqMax": null,
+   "em": "2026-12-11",
+   "motivo": "sem cotação"
+  },
+  "TPIS4": {
+   "liqMax": null,
+   "em": "2026-12-11",
    "motivo": "sem cotação"
   },
   "TRIS11": {
