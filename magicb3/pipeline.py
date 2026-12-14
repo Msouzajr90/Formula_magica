@@ -281,7 +281,8 @@ def montar_carteira(params: C.Params, *, progresso=_nada, usar_cache: bool = Tru
         log.warning("%s fora da otimização: %s", t, motivo)
     rets = rets.drop(columns=list(suspeitas))
 
-    mu, cov = optimizer.estimar(rets, params.metodo_retorno, params.metodo_covariancia)
+    mu, cov = optimizer.estimar(rets, params.metodo_retorno, params.metodo_covariancia,
+                                params.meia_vida_retorno_dias)
     fr = optimizer.fronteira_eficiente(
         mu, cov, pontos=params.n_carteiras_fronteira,
         w_max=params.peso_maximo_ativo, w_min=params.peso_minimo_ativo,

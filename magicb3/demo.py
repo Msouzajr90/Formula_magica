@@ -157,7 +157,8 @@ def resultado_demo(params: C.Params) -> Resultado:
     sel = rk[rk["SELECIONADA"]].copy()
 
     rets = _retornos_sinteticos(sel["TICKER"].tolist(), params.janela_retornos_dias)
-    mu, cov = optimizer.estimar(rets, params.metodo_retorno, params.metodo_covariancia)
+    mu, cov = optimizer.estimar(rets, params.metodo_retorno, params.metodo_covariancia,
+                                params.meia_vida_retorno_dias)
     fr = optimizer.fronteira_eficiente(
         mu, cov, pontos=params.n_carteiras_fronteira,
         w_max=params.peso_maximo_ativo, w_min=params.peso_minimo_ativo,

@@ -71,6 +71,11 @@ def mu_hist(returns: pd.DataFrame) -> pd.Series:
     return returns.mean() * DIAS_ANO
 
 
+def lambda_da_meia_vida(meia_vida_dias: float) -> float:
+    """λ tal que o peso cai à metade em `meia_vida_dias` pregões."""
+    return 0.5 ** (1.0 / meia_vida_dias)
+
+
 def mu_ewma(returns: pd.DataFrame, lam: float = 0.97) -> pd.Series:
     n = len(returns)
     w = lam ** np.arange(n - 1, -1, -1)
@@ -85,9 +90,14 @@ def mu_shrink(returns: pd.DataFrame, intensidade: float = 0.5) -> pd.Series:
     return (1 - intensidade) * m + intensidade * m.mean()
 
 
-def estimar(returns: pd.DataFrame, metodo_mu: str, metodo_cov: str
-            ) -> tuple[pd.Series, pd.DataFrame]:
-    mu = {"hist": mu_hist, "ewma": mu_ewma, "media_ponderada": mu_shrink}[metodo_mu](returns)
+def estimar(returns: pd.DataFrame, metodo_mu: str, metodo_cov: str,
+            meia_vida_mu: float | None = None) -> tuple[pd.Series, pd.DataFrame]:
+    """`meia_vida_mu` (pregões) só vale para metodo_mu="ewma"; None = λ 0,97,
+    o padrão antigo, que a aba Simulação ainda usa."""
+    if metodo_mu == "ewma" and meia_vida_mu:
+        mu = mu_ewma(returns, lambda_da_meia_vida(meia_vida_mu))
+    else:
+        mu = {"hist": mu_hist, "ewma": mu_ewma, "media_ponderada": mu_shrink}[metodo_mu](returns)
     cov = {"hist": cov_hist, "ewma": cov_ewma, "ledoit_wolf": cov_ledoit_wolf}[metodo_cov](returns)
     return mu, cov
 

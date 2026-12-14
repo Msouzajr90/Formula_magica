@@ -167,6 +167,13 @@ class Params:
     janela_retornos_dias: int = 252               # 1 ano de pregão
     metodo_covariancia: Literal["ledoit_wolf", "hist", "ewma"] = "ledoit_wolf"
     metodo_retorno: Literal["hist", "ewma", "media_ponderada"] = "ewma"
+    # Meia-vida da média exponencial do retorno esperado, em pregões. Era
+    # λ = 0,97 (meia-vida de 23 pregões): o "retorno esperado anual" virava o
+    # último mês e meio × 252 — de −122% a +275% ao ano em 12/2026. Com 252, o
+    # pregão de um ano atrás pesa metade do de hoje. Escolha do Marco em
+    # 02/12/2026, depois do backtest em FRONTEIRA.md. O site usa o mesmo valor
+    # (MEIA_VIDA_MU em app.js; um teste confere).
+    meia_vida_retorno_dias: int = 252
     peso_maximo_ativo: float = 0.15
     peso_minimo_ativo: float = 0.0
     permitir_venda_descoberta: bool = False

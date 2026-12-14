@@ -53,11 +53,34 @@ dela contra ele, com tolerância zero).
 - No `dados.json` publicado em 01/12/2026: 20 carteiras, de 25,0% a 51,8% de
   volatilidade. A tela recalcula em ~160 ms; o backtest de 5 anos em ~350 ms.
 
-## O que continua aberto: o retorno esperado
+## Retorno esperado: meia-vida de um ano (decisão de 02/12/2026)
 
-A fronteira agora vai de **1% a 158% ao ano** de retorno esperado, com papéis a
-+275% (ALLD3) e −122% (TEND3). Não é defeito de conta: é o estimador. O
-`mu_ewma` usa λ = 0,97 sobre retornos diários, o que dá meia-vida de 23
-pregões — o "retorno esperado anual" é, na prática, o último mês e meio
-multiplicado por 252. Depois da queda de 26/10/2026 isso puxa tudo. A escolha
-de método é do Marco; opções na conversa de 02/12/2026.
+O `mu_ewma` usava λ = 0,97 sobre retornos diários — meia-vida de 23 pregões:
+o "retorno esperado anual" era o último mês e meio × 252. A fronteira ia de
+1% a 158% ao ano, com papéis de −122% a +275%.
+
+Backtest do site (2021–2026, 30 ações, teto 15%, 9 combinações de período e
+rebalanceamento), retorno ao ano no perfil do meio da curva, trimestral:
+
+| período | λ 0,97 | meia-vida 252 | média de 1 ano encolhida | mínima variância |
+|---|---|---|---|---|
+| 2 anos | 23,1% | 25,4% | 24,3% | 12,1% |
+| 3 anos | 10,0% | 13,4% | 13,6% | 6,2% |
+| 5 anos | 12,8% | 15,2% | 15,2% | 9,2% |
+
+A ponta de retorno máximo foi a pior em todos os métodos. As janelas se
+sobrepõem (todas terminam em 09/2026) e quase nenhuma configuração bateu o
+Ibovespa: diferença de 1–2 pontos é ruído.
+
+**Escolha do Marco: média exponencial com meia-vida de 252 pregões**
+(λ = 0,5^(1/252) ≈ 0,99725; o pregão de um ano atrás pesa metade do de hoje).
+`Params.meia_vida_retorno_dias = 252`, passado a `optimizer.estimar` pelo
+robô, pelo `backtest_historico.py` e pela demonstração; no site,
+`MEIA_VIDA_MU` em `app.js` para o backtest. Três testes conferem que os dois
+lados usam o mesmo número e a mesma fórmula.
+
+Prévia com a base de preços da Simulação até 01/12/2026 (os mesmos 30
+papéis): retornos esperados de −83% a +71% (mediana −2%); fronteira de +17% a
++52% ao ano, volatilidade de 25% a 41%. Antes: −4% a +168%.
+
+A aba Simulação continua com λ = 0,97 (é outro motor, com os testes dela).

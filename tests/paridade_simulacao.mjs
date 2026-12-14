@@ -37,7 +37,7 @@ function appjs() {
     addEventListener() {}, innerWidth: 1200, location: { search: '', hash: '' },
     Intl, Math, JSON, Set, Map, Float64Array, Array, Object, console, setTimeout, clearTimeout,
   });
-  runInContext(fonte + '\n;globalThis.__app = { otimizar, fronteira, motivoSuspeita, carteiraRetornoMaximo };', ctx);
+  runInContext(fonte + '\n;globalThis.__app = { otimizar, fronteira, motivoSuspeita, carteiraRetornoMaximo, muEwma, LAMBDA_MU };', ctx);
   return ctx.__app;
 }
 

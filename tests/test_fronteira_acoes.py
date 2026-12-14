@@ -191,3 +191,35 @@ def test_com_um_papel_envenenado_a_fronteira_antiga_virava_um_ponto():
     for w in ws:
         assert np.allclose(w[1:], 1 / 19, atol=1e-4)
     assert np.allclose(ws[0], ws[2], atol=1e-3)
+
+
+# ---------------------------------------------------------------------------
+# 3. Retorno esperado: média exponencial com meia-vida de 1 ano (02/12/2026)
+# ---------------------------------------------------------------------------
+def test_meia_vida_do_retorno_igual_no_robo_e_no_site():
+    import re
+    from magicb3.config import Params
+    fonte = (RAIZ / "web" / "public" / "app.js").read_text(encoding="utf-8")
+    m = re.search(r"const MEIA_VIDA_MU = (\d+);", fonte)
+    assert m and int(m.group(1)) == Params().meia_vida_retorno_dias == 252
+    assert "muEwma(X, LAMBDA_MU)" in fonte          # o backtest usa a mesma
+
+
+def test_meia_vida_vale_metade_do_peso():
+    lam = optimizer.lambda_da_meia_vida(252)
+    assert lam ** 252 == pytest.approx(0.5)
+    r = _retornos(p=5)
+    mu, _ = optimizer.estimar(r, "ewma", "ledoit_wolf", 252)
+    pd.testing.assert_series_equal(mu, optimizer.mu_ewma(r, lam))
+    # sem meia-vida continua o padrão antigo (a Simulação depende dele)
+    mu97, _ = optimizer.estimar(r, "ewma", "ledoit_wolf")
+    pd.testing.assert_series_equal(mu97, optimizer.mu_ewma(r))
+
+
+@precisa_node
+def test_media_exponencial_do_site_bate_com_a_do_robo():
+    r = _retornos(p=6)
+    lam = optimizer.lambda_da_meia_vida(252)
+    # o backtest do site chama muEwma(X, LAMBDA_MU); sem lambda, é o padrão 0,97
+    js_mu = js("appjs:muEwma", r.to_numpy().tolist(), lam)
+    np.testing.assert_allclose(js_mu, optimizer.mu_ewma(r, lam).to_numpy(), rtol=1e-12)

@@ -272,7 +272,14 @@ function covLedoitWolf(X) {
     Array.from(linha, (v, j) => (delta * F[i][j] + (1 - delta) * v) * DIAS_ANO));
 }
 
-/** Retorno esperado por média exponencial — dá mais peso ao passado recente. */
+/** Meia-vida da média exponencial do retorno esperado, em pregões — a mesma
+ *  de magicb3/config.py (meia_vida_retorno_dias); um teste confere. */
+const MEIA_VIDA_MU = 252;
+const LAMBDA_MU = Math.pow(0.5, 1 / MEIA_VIDA_MU);
+
+/** Retorno esperado por média exponencial — dá mais peso ao passado recente.
+ *  O padrão 0,97 fica para a Simulação confrontar a cópia dela; a aba de
+ *  ações chama com LAMBDA_MU. */
 function muEwma(X, lam = 0.97) {
   const n = X.length, p = X[0].length;
   const w = new Float64Array(n);
@@ -602,7 +609,7 @@ function rodarBacktest(H, cfg) {
     for (let i = j0; i < ini; i++)
       X.push(colunas.map(s => (s[i] ?? 0) / esc));
 
-    const S = covLedoitWolf(X), mu = muEwma(X);
+    const S = covLedoitWolf(X), mu = muEwma(X, LAMBDA_MU);
     // fronteira reduzida: o backtest roda a cada mudança de controle
     // só a carteira do perfil escolhido: o mesmo alvo de retorno da tela
     // principal (k-ésimo de 20 entre a mínima variância e o retorno máximo)

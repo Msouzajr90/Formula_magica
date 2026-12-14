@@ -150,7 +150,7 @@ def main() -> int:
         if len(cols) < 3:
             return None
         mu, cov = optimizer.estimar(hist_r[cols], params.metodo_retorno,
-                                    params.metodo_covariancia)
+                                    params.metodo_covariancia, params.meia_vida_retorno_dias)
         fr = optimizer.fronteira_eficiente(mu, cov, pontos=3,
                                            w_max=params.peso_maximo_ativo,
                                            rf=params.taxa_livre_risco_aa)
