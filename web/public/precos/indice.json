@@ -1,6 +1,6 @@
 {
  "v": 1,
- "geradoEm": "2026-12-19 05:47",
+ "geradoEm": "2026-12-22 02:55",
  "demo": false,
  "escala": 1000000,
  "corteLiquidez": 1000000.0,
@@ -11,14 +11,14 @@
    "nome": "Ibovespa",
    "arquivo": "_IBOV.json",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "esc": 1000000
   },
   "CDI": {
    "nome": "CDI",
    "arquivo": "_CDI.json",
    "i0": 1,
-   "n": 4204,
+   "n": 4205,
    "esc": 100000000
   }
  },
@@ -29,160 +29,160 @@
    "nome": "It Now prefixado 5 anos",
    "classe": "etf",
    "i0": 4001,
-   "n": 205,
+   "n": 206,
    "liqMax": 3695424,
-   "liq": 2936310,
-   "neg": 1.0
+   "liq": 2911342,
+   "neg": 0.984
   },
   {
    "t": "AAZQ11",
    "nome": "AZ QUEST SOLE FIAGRO - IMOBILIÁRIO",
    "classe": "fii",
    "i0": 3210,
-   "n": 996,
+   "n": 997,
    "liqMax": 1176134,
-   "liq": 587827,
-   "neg": 1.0
+   "liq": 563187,
+   "neg": 0.984
   },
   {
    "t": "ABEV3",
    "nome": "AMBEV S.A.",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
-   "liqMax": 615953618,
-   "liq": 600119916,
-   "neg": 1.0
+   "n": 4206,
+   "liqMax": 615955058,
+   "liq": 607320311,
+   "neg": 0.984
   },
   {
    "t": "ACWI11",
    "nome": "Trend mundo (ACWI)",
    "classe": "etf",
    "i0": 2738,
-   "n": 1468,
+   "n": 1469,
    "liqMax": 10953520,
-   "liq": 5620984,
-   "neg": 1.0
+   "liq": 5587709,
+   "neg": 0.984
   },
   {
    "t": "AFHI11",
    "nome": "AF INVEST CRI FII",
    "classe": "fii",
    "i0": 3484,
-   "n": 722,
+   "n": 723,
    "liqMax": 1536734,
-   "liq": 1052178,
-   "neg": 1.0
+   "liq": 1040701,
+   "neg": 0.984
   },
   {
    "t": "AGRI11",
    "nome": "BB agronegócio",
    "classe": "etf",
    "i0": 3064,
-   "n": 1142,
+   "n": 1143,
    "liqMax": 1159409,
-   "liq": 82820,
-   "neg": 0.984
+   "liq": 82669,
+   "neg": 0.968
   },
   {
    "t": "AGRO3",
    "nome": "BRASILAGRO - CIA BRAS DE PROP AGRICOLAS",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 34987459,
-   "liq": 4548459,
-   "neg": 1.0
+   "liq": 4470304,
+   "neg": 0.984
   },
   {
    "t": "AIEC11",
    "nome": "ARCH EDIFICIOS CORPORATIVOS FII",
    "classe": "fii",
    "i0": 3016,
-   "n": 1190,
+   "n": 1191,
    "liqMax": 2171382,
-   "liq": 1885675,
-   "neg": 1.0
+   "liq": 1901091,
+   "neg": 0.984
   },
   {
    "t": "AJFI11",
    "nome": "AJ MALLS FUNDO DE INVESTIMENTO IMOBILIÁRIO",
    "classe": "fii",
    "i0": 3431,
-   "n": 775,
+   "n": 776,
    "liqMax": 2134907,
-   "liq": 2127896,
-   "neg": 1.0
+   "liq": 2129469,
+   "neg": 0.984
   },
   {
    "t": "ALLD3",
    "nome": "ALLIED TECNOLOGIA S.A.",
    "classe": "acao",
    "i0": 2786,
-   "n": 1420,
+   "n": 1421,
    "liqMax": 17612000,
-   "liq": 11582124,
-   "neg": 1.0
+   "liq": 11648737,
+   "neg": 0.984
   },
   {
    "t": "ALOS3",
    "nome": "ALLOS S.A.",
    "classe": "acao",
    "i0": 270,
-   "n": 3936,
+   "n": 3937,
    "liqMax": 265665851,
-   "liq": 235747423,
-   "neg": 1.0
+   "liq": 233354565,
+   "neg": 0.984
   },
   {
    "t": "ALPA4",
    "nome": "ALPARGATAS S.A.",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 142579698,
-   "liq": 34536543,
-   "neg": 1.0
+   "liq": 33453785,
+   "neg": 0.984
   },
   {
    "t": "ALUG11",
    "nome": "Investo imobiliário global",
    "classe": "etf",
    "i0": 2925,
-   "n": 1281,
+   "n": 1282,
    "liqMax": 1573148,
-   "liq": 320715,
-   "neg": 1.0
+   "liq": 319345,
+   "neg": 0.984
   },
   {
    "t": "ALUP11",
    "nome": "ALUPAR INVESTIMENTO S/A",
    "classe": "acao",
    "i0": 817,
-   "n": 3389,
+   "n": 3390,
    "liqMax": 56520627,
-   "liq": 52478238,
-   "neg": 1.0
+   "liq": 54608870,
+   "neg": 0.984
   },
   {
    "t": "ALZR11",
    "nome": "ALIANZA TRUST FII RL",
    "classe": "fii",
    "i0": 1981,
-   "n": 2225,
+   "n": 2226,
    "liqMax": 3942338,
-   "liq": 3704426,
-   "neg": 1.0
+   "liq": 3670583,
+   "neg": 0.984
   },
   {
    "t": "AMER3",
    "nome": "AMERICANAS S.A. - EM RECUPERAÇÃO JUDICIAL",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 499533061,
-   "liq": 10809353,
-   "neg": 1.0,
+   "liq": 10667839,
+   "neg": 0.984,
    "saltos": [
     [
      "2014-01-27",
@@ -211,10 +211,10 @@
    "nome": "AUTOMOB PARTICIPAÇÕES S.A.",
    "classe": "acao",
    "i0": 3707,
-   "n": 499,
+   "n": 500,
    "liqMax": 12136046,
-   "liq": 1298155,
-   "neg": 1.0,
+   "liq": 1297727,
+   "neg": 0.984,
    "saltos": [
     [
      "2026-10-26",
@@ -227,10 +227,10 @@
    "nome": "ANIMA HOLDING S.A.",
    "classe": "acao",
    "i0": 947,
-   "n": 3259,
+   "n": 3260,
    "liqMax": 41117226,
-   "liq": 32358651,
-   "neg": 1.0,
+   "liq": 31984863,
+   "neg": 0.984,
    "saltos": [
     [
      "2026-10-26",
@@ -243,10 +243,10 @@
    "nome": "ARMAC LOCAÇÃO, LOGÍSTICA E SERVIÇOS S.A.",
    "classe": "acao",
    "i0": 2861,
-   "n": 1345,
+   "n": 1346,
    "liqMax": 19181223,
-   "liq": 7003438,
-   "neg": 1.0,
+   "liq": 6871871,
+   "neg": 0.984,
    "saltos": [
     [
      "2026-10-26",
@@ -259,10 +259,10 @@
    "nome": "ASSAI",
    "classe": "acao",
    "i0": 2757,
-   "n": 1449,
+   "n": 1450,
    "liqMax": 346422327,
-   "liq": 206449800,
-   "neg": 1.0,
+   "liq": 206169151,
+   "neg": 0.984,
    "saltos": [
     [
      "2026-10-26",
@@ -275,30 +275,30 @@
    "nome": "UNIÃO PET PARTICIPAÇÕES S.A.",
    "classe": "acao",
    "i0": 3967,
-   "n": 239,
+   "n": 240,
    "liqMax": 24773057,
-   "liq": 22269027,
-   "neg": 1.0
+   "liq": 21980243,
+   "neg": 0.984
   },
   {
    "t": "AURE3",
    "nome": "AUREN ENERGIA S.A.",
    "classe": "acao",
    "i0": 3025,
-   "n": 1181,
+   "n": 1182,
    "liqMax": 71516565,
-   "liq": 63170761,
-   "neg": 1.0
+   "liq": 62493982,
+   "neg": 0.984
   },
   {
    "t": "AXIA3",
    "nome": "AXIA ENERGIA S.A.",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 1049603987,
-   "liq": 906161096,
-   "neg": 1.0,
+   "liq": 900190236,
+   "neg": 0.984,
    "saltos": [
     [
      "2017-08-22",
@@ -311,10 +311,10 @@
    "nome": "AZEVEDO E TRAVASSOS S.A.",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
-   "liqMax": 13154119,
-   "liq": 13152988,
-   "neg": 1.0,
+   "n": 4206,
+   "liqMax": 13156850,
+   "liq": 13073768,
+   "neg": 0.984,
    "saltos": [
     [
      "2011-05-20",
@@ -399,10 +399,10 @@
    "nome": "AZEVEDO E TRAVASSOS S.A.",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 10289014,
-   "liq": 2982964,
-   "neg": 1.0,
+   "liq": 2977419,
+   "neg": 0.984,
    "saltos": [
     [
      "2011-05-02",
@@ -439,30 +439,30 @@
    "nome": "AZ QUEST PANORAMA LOGISTICA FII RESP LIM",
    "classe": "fii",
    "i0": 3636,
-   "n": 570,
+   "n": 571,
    "liqMax": 1080357,
-   "liq": 645794,
-   "neg": 1.0
+   "liq": 648866,
+   "neg": 0.984
   },
   {
    "t": "AZTE3",
    "nome": "AZEVEDO & TRAVASSOS ENERGIA S.A.",
    "classe": "acao",
    "i0": 3784,
-   "n": 422,
+   "n": 423,
    "liqMax": 2654986,
-   "liq": 722565,
-   "neg": 1.0
+   "liq": 685131,
+   "neg": 0.984
   },
   {
    "t": "AZUL3",
    "nome": "AZUL S.A.",
    "classe": "acao",
    "i0": 3973,
-   "n": 233,
+   "n": 234,
    "liqMax": 37195540687,
-   "liq": 2917448,
-   "neg": 1.0,
+   "liq": 2812119,
+   "neg": 0.984,
    "saltos": [
     [
      "2026-01-14",
@@ -491,20 +491,20 @@
    "nome": "AZZAS 2154 S.A.",
    "classe": "acao",
    "i0": 269,
-   "n": 3937,
+   "n": 3938,
    "liqMax": 157252974,
-   "liq": 87119264,
-   "neg": 1.0
+   "liq": 85697576,
+   "neg": 0.984
   },
   {
    "t": "B3SA3",
    "nome": "B3 S.A. - BRASIL, BOLSA, BALCÃO",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 1208981296,
-   "liq": 1012299734,
-   "neg": 1.0,
+   "liq": 991316402,
+   "neg": 0.984,
    "saltos": [
     [
      "2011-05-09",
@@ -517,20 +517,20 @@
    "nome": "Bradesco IMA-B 5+",
    "classe": "etf",
    "i0": 2460,
-   "n": 1746,
+   "n": 1747,
    "liqMax": 27023310,
-   "liq": 17202954,
-   "neg": 1.0
+   "liq": 17199890,
+   "neg": 0.984
   },
   {
    "t": "B5P211",
    "nome": "It Now IMA-B 5",
    "classe": "etf",
    "i0": 2690,
-   "n": 1516,
+   "n": 1517,
    "liqMax": 29084545,
-   "liq": 25429014,
-   "neg": 1.0,
+   "liq": 25239444,
+   "neg": 0.984,
    "saltos": [
     [
      "2026-01-08",
@@ -543,130 +543,130 @@
    "nome": "BCO BRASIL S.A.",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 1157194192,
-   "liq": 1060192729,
-   "neg": 1.0
+   "liq": 1037574939,
+   "neg": 0.984
   },
   {
    "t": "BBDC3",
    "nome": "BCO BRADESCO S.A.",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 273513718,
-   "liq": 241090038,
-   "neg": 1.0
+   "liq": 242382898,
+   "neg": 0.984
   },
   {
    "t": "BBDC4",
    "nome": "BCO BRADESCO S.A.",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 1278877871,
-   "liq": 1146280363,
-   "neg": 1.0
+   "liq": 1145156589,
+   "neg": 0.984
   },
   {
    "t": "BBIG11",
    "nome": "BB PREMIUM MALLS FII DE RESPONSABILIDADE LIMITADA",
    "classe": "fii",
    "i0": 3550,
-   "n": 656,
+   "n": 657,
    "liqMax": 1478451,
-   "liq": 774928,
-   "neg": 1.0
+   "liq": 757978,
+   "neg": 0.984
   },
   {
    "t": "BBOV11",
    "nome": "BB Ibovespa",
    "classe": "etf",
    "i0": 2667,
-   "n": 1539,
+   "n": 1540,
    "liqMax": 58566691,
-   "liq": 18187953,
-   "neg": 1.0
+   "liq": 18169468,
+   "neg": 0.984
   },
   {
    "t": "BBSE3",
    "nome": "BB SEGURIDADE PARTICIPAÇÕES S.A.",
    "classe": "acao",
    "i0": 820,
-   "n": 3386,
+   "n": 3387,
    "liqMax": 323948896,
-   "liq": 288140210,
-   "neg": 1.0
+   "liq": 285046591,
+   "neg": 0.984
   },
   {
    "t": "BCIA11",
    "nome": "BRADESCO CARTEIRA IMOBILIÁRIA ATIVA FII",
    "classe": "fii",
    "i0": 1924,
-   "n": 2282,
+   "n": 2283,
    "liqMax": 1300047,
-   "liq": 448665,
-   "neg": 1.0
+   "liq": 447657,
+   "neg": 0.984
   },
   {
    "t": "BCIC11",
    "nome": "Morningstar setores cíclicos",
    "classe": "etf",
    "i0": 3248,
-   "n": 958,
+   "n": 959,
    "liqMax": 1483674,
-   "liq": 955859,
-   "neg": 0.984
+   "liq": 955441,
+   "neg": 0.968
   },
   {
    "t": "BCRI11",
    "nome": "BANESTES RECEBIVEIS IMOBILIARIOS FII",
    "classe": "fii",
    "i0": 1924,
-   "n": 2282,
+   "n": 2283,
    "liqMax": 2670423,
-   "liq": 450566,
-   "neg": 1.0
+   "liq": 442467,
+   "neg": 0.984
   },
   {
    "t": "BDEF11",
    "nome": "Morningstar setores defensivos",
    "classe": "etf",
    "i0": 3248,
-   "n": 958,
+   "n": 959,
    "liqMax": 1968943,
-   "liq": 1042715,
-   "neg": 1.0
+   "liq": 1041982,
+   "neg": 0.984
   },
   {
    "t": "BDIF11",
    "nome": "BTG PACTUAL DÍVIDA INFRA FIF EM COTAS DE FUNDOS INCENTIVADOS DE INVESTIMENTO EM ",
    "classe": "fii",
    "i0": 2794,
-   "n": 1412,
+   "n": 1413,
    "liqMax": 5480784,
-   "liq": 2268146,
-   "neg": 1.0
+   "liq": 2247209,
+   "neg": 0.984
   },
   {
    "t": "BEEF3",
    "nome": "MINERVA S.A.",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 125378194,
-   "liq": 85545738,
-   "neg": 1.0
+   "liq": 82157632,
+   "neg": 0.984
   },
   {
    "t": "BHIA3",
    "nome": "GRUPO CASAS BAHIA S.A.",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 1682977542,
-   "liq": 12644877,
-   "neg": 1.0,
+   "liq": 12369604,
+   "neg": 0.984,
    "saltos": [
     [
      "2014-03-14",
@@ -683,30 +683,30 @@
    "nome": "BRADESCO FIF - CIC RF INCENTIVADO DE INVESTIMENTO EM INFRAESTRUTURA CDI CRED PRI",
    "classe": "fii",
    "i0": 3665,
-   "n": 541,
+   "n": 542,
    "liqMax": 2285533,
-   "liq": 2274015,
-   "neg": 1.0
+   "liq": 2244635,
+   "neg": 0.984
   },
   {
    "t": "BITH11",
    "nome": "Hashdex bitcoin",
    "classe": "etf",
    "i0": 2865,
-   "n": 1341,
+   "n": 1342,
    "liqMax": 23283673,
-   "liq": 12087735,
-   "neg": 1.0
+   "liq": 12032867,
+   "neg": 0.984
   },
   {
    "t": "BITI11",
    "nome": "It Now bitcoin",
    "classe": "etf",
    "i0": 3181,
-   "n": 1025,
+   "n": 1026,
    "liqMax": 3049889,
-   "liq": 772914,
-   "neg": 1.0,
+   "liq": 772356,
+   "neg": 0.984,
    "saltos": [
     [
      "2026-01-22",
@@ -719,210 +719,210 @@
    "nome": "BLAU FARMACÊUTICA S.A.",
    "classe": "acao",
    "i0": 2791,
-   "n": 1415,
+   "n": 1416,
    "liqMax": 17913246,
-   "liq": 3566641,
-   "neg": 1.0
+   "liq": 3532409,
+   "neg": 0.984
   },
   {
    "t": "BLFT11",
    "nome": "B-Index LFT curto prazo",
    "classe": "etf",
    "i0": 3916,
-   "n": 290,
+   "n": 291,
    "liqMax": 6459230,
-   "liq": 1136312,
-   "neg": 1.0
+   "liq": 1121940,
+   "neg": 0.984
   },
   {
    "t": "BMEB4",
    "nome": "BCO MERCANTIL DO BRASIL S.A.",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 3175054,
-   "liq": 1676166,
-   "neg": 1.0
+   "liq": 1678520,
+   "neg": 0.984
   },
   {
    "t": "BMGB4",
    "nome": "BANCO BMG S/A",
    "classe": "acao",
    "i0": 2452,
-   "n": 1754,
+   "n": 1755,
    "liqMax": 26125576,
-   "liq": 12024501,
-   "neg": 1.0
+   "liq": 12009333,
+   "neg": 0.984
   },
   {
    "t": "BMOB3",
    "nome": "BEMOBI MOBILE TECH S.A.",
    "classe": "acao",
    "i0": 2747,
-   "n": 1459,
+   "n": 1460,
    "liqMax": 35033970,
-   "liq": 23988902,
-   "neg": 1.0
+   "liq": 23696999,
+   "neg": 0.984
   },
   {
    "t": "BOVA11",
    "nome": "iShares Ibovespa",
    "classe": "etf",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 1296957043,
-   "liq": 1011130198,
-   "neg": 1.0
+   "liq": 1003669137,
+   "neg": 0.984
   },
   {
    "t": "BOVB11",
    "nome": "Bradesco Ibovespa",
    "classe": "etf",
    "i0": 2343,
-   "n": 1863,
+   "n": 1864,
    "liqMax": 47490982,
-   "liq": 7879362,
-   "neg": 1.0
+   "liq": 7821156,
+   "neg": 0.984
   },
   {
    "t": "BOVS11",
    "nome": "Safra Ibovespa",
    "classe": "etf",
    "i0": 2823,
-   "n": 1383,
+   "n": 1384,
    "liqMax": 2040616,
-   "liq": 774204,
-   "neg": 1.0
+   "liq": 774200,
+   "neg": 0.984
   },
   {
    "t": "BOVV11",
    "nome": "It Now Ibovespa",
    "classe": "etf",
    "i0": 1626,
-   "n": 2580,
+   "n": 2581,
    "liqMax": 460717006,
-   "liq": 133990935,
-   "neg": 1.0
+   "liq": 132947130,
+   "neg": 0.984
   },
   {
    "t": "BOVX11",
    "nome": "Trend Ibovespa",
    "classe": "etf",
    "i0": 2834,
-   "n": 1372,
+   "n": 1373,
    "liqMax": 38697071,
-   "liq": 24629526,
-   "neg": 1.0
+   "liq": 24557519,
+   "neg": 0.984
   },
   {
    "t": "BPAC11",
    "nome": "BCO BTG PACTUAL S.A.",
    "classe": "acao",
    "i0": 1770,
-   "n": 2436,
+   "n": 2437,
    "liqMax": 1241208314,
-   "liq": 1123237794,
-   "neg": 1.0
+   "liq": 1115674984,
+   "neg": 0.984
   },
   {
    "t": "BRAP3",
    "nome": "BRADESPAR",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 13658433,
-   "liq": 1594064,
-   "neg": 1.0
+   "liq": 1583589,
+   "neg": 0.984
   },
   {
    "t": "BRAP4",
    "nome": "BRADESPAR",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 211855677,
-   "liq": 86117652,
-   "neg": 1.0
+   "liq": 85130824,
+   "neg": 0.984
   },
   {
    "t": "BRAV3",
    "nome": "BRAVA ENERGIA S.A.",
    "classe": "acao",
    "i0": 2688,
-   "n": 1518,
+   "n": 1519,
    "liqMax": 283890071,
-   "liq": 70450644,
-   "neg": 1.0
+   "liq": 67299240,
+   "neg": 0.984
   },
   {
    "t": "BRAX11",
    "nome": "iShares IBrX-100",
    "classe": "etf",
    "i0": 33,
-   "n": 4173,
+   "n": 4174,
    "liqMax": 2347652,
-   "liq": 1406990,
-   "neg": 1.0
+   "liq": 1393449,
+   "neg": 0.984
   },
   {
    "t": "BRBI11",
    "nome": "BRBI BR PARTNERS S.A",
    "classe": "acao",
    "i0": 2850,
-   "n": 1356,
+   "n": 1357,
    "liqMax": 17531245,
-   "liq": 10068044,
-   "neg": 1.0
+   "liq": 9995837,
+   "neg": 0.984
   },
   {
    "t": "BRCO11",
    "nome": "BRESCO LOGISTICA FUNDO DE INVESTIMENTO IMOBILIÁRIO",
    "classe": "fii",
    "i0": 2456,
-   "n": 1750,
+   "n": 1751,
    "liqMax": 9926329,
-   "liq": 8349565,
-   "neg": 1.0
+   "liq": 8317814,
+   "neg": 0.984
   },
   {
    "t": "BRCR11",
    "nome": "BC FUND FII",
    "classe": "fii",
    "i0": 1135,
-   "n": 3071,
+   "n": 3072,
    "liqMax": 17335804,
-   "liq": 2352536,
-   "neg": 1.0
+   "liq": 2308513,
+   "neg": 0.984
   },
   {
    "t": "BRKM3",
    "nome": "BRASKEM S.A.",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 2545013,
-   "liq": 178729,
-   "neg": 1.0
+   "liq": 172891,
+   "neg": 0.984
   },
   {
    "t": "BRKM5",
    "nome": "BRASKEM S.A.",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 213696319,
-   "liq": 19521275,
-   "neg": 1.0
+   "liq": 19080056,
+   "neg": 0.984
   },
   {
    "t": "BRSR3",
    "nome": "BANCO DO ESTADO DO RIO GRANDE DO SUL SA",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 1127668,
-   "liq": 159875,
-   "neg": 1.0,
+   "liq": 158583,
+   "neg": 0.984,
    "saltos": [
     [
      "2015-11-13",
@@ -947,110 +947,110 @@
    "nome": "BANCO DO ESTADO DO RIO GRANDE DO SUL SA",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 47551201,
-   "liq": 39257608,
-   "neg": 1.0
+   "liq": 34610135,
+   "neg": 0.984
   },
   {
    "t": "BRST3",
    "nome": "BRISANET SERVIÇOS DE TELECOMUNICAÇÕES S.A.",
    "classe": "acao",
    "i0": 3726,
-   "n": 480,
+   "n": 481,
    "liqMax": 1309281,
-   "liq": 1093301,
-   "neg": 1.0
+   "liq": 1089928,
+   "neg": 0.984
   },
   {
    "t": "BRXC11",
    "nome": "BTG Teva IABR selector",
    "classe": "etf",
    "i0": 3897,
-   "n": 309,
+   "n": 310,
    "liqMax": 1464802,
-   "liq": 503619,
-   "neg": 1.0
+   "liq": 503484,
+   "neg": 0.984
   },
   {
    "t": "BTLG11",
    "nome": "BTGP LOGISTICA FII",
    "classe": "fii",
    "i0": 1135,
-   "n": 3071,
+   "n": 3072,
    "liqMax": 25027037,
-   "liq": 23971181,
-   "neg": 1.0
+   "liq": 23799374,
+   "neg": 0.984
   },
   {
    "t": "BTRU11",
    "nome": "BTG RENDA URB FII",
    "classe": "fii",
    "i0": 2717,
-   "n": 1489,
+   "n": 1490,
    "liqMax": 9989793,
    "liq": 3395130,
-   "neg": 1.0
+   "neg": 0.974
   },
   {
    "t": "CAML3",
    "nome": "CAMIL ALIMENTOS S.A.",
    "classe": "acao",
    "i0": 1917,
-   "n": 2289,
+   "n": 2290,
    "liqMax": 26721331,
-   "liq": 9596800,
-   "neg": 1.0
+   "liq": 9544723,
+   "neg": 0.984
   },
   {
    "t": "CAPE11",
    "nome": "iShares Ibovespa BR+ Cap 5%",
    "classe": "etf",
    "i0": 3847,
-   "n": 358,
+   "n": 360,
    "liqMax": 2072086,
-   "liq": 2060028,
-   "neg": 0.905
+   "liq": 2060019,
+   "neg": 0.889
   },
   {
    "t": "CASH3",
    "nome": "MÉLIUZ S.A.",
    "classe": "acao",
    "i0": 2685,
-   "n": 1521,
+   "n": 1522,
    "liqMax": 309544610,
-   "liq": 7188921,
-   "neg": 1.0
+   "liq": 6836406,
+   "neg": 0.984
   },
   {
    "t": "CBAV3",
    "nome": "COMPANHIA BRASILEIRA DE ALUMÍNIO",
    "classe": "acao",
    "i0": 2852,
-   "n": 1354,
+   "n": 1355,
    "liqMax": 68837352,
-   "liq": 44059792,
-   "neg": 1.0
+   "liq": 43706732,
+   "neg": 0.984
   },
   {
    "t": "CDII11",
    "nome": "SPARTA INFRA CDI FI FINANCEIRO EM COTAS DE FUNDOS INCENTIVADOS DE INVESTIMENTO E",
    "classe": "fii",
    "i0": 3312,
-   "n": 894,
+   "n": 895,
    "liqMax": 8161383,
-   "liq": 8161383,
-   "neg": 1.0
+   "liq": 8065602,
+   "neg": 0.984
   },
   {
    "t": "CEAB3",
    "nome": "C&A MODAS S.A.",
    "classe": "acao",
    "i0": 2436,
-   "n": 1770,
+   "n": 1771,
    "liqMax": 164401155,
-   "liq": 120066999,
-   "neg": 1.0,
+   "liq": 120283854,
+   "neg": 0.984,
    "saltos": [
     [
      "2026-10-26",
@@ -1063,10 +1063,10 @@
    "nome": "Investo semicondutores",
    "classe": "etf",
    "i0": 3897,
-   "n": 309,
+   "n": 310,
    "liqMax": 7075442,
-   "liq": 6799905,
-   "neg": 1.0,
+   "liq": 6776859,
+   "neg": 0.984,
    "saltos": [
     [
      "2025-12-23",
@@ -1079,70 +1079,70 @@
    "nome": "CLAVE INDICES FII RL",
    "classe": "fii",
    "i0": 3428,
-   "n": 778,
+   "n": 779,
    "liqMax": 2440601,
-   "liq": 727354,
-   "neg": 1.0
+   "liq": 713285,
+   "neg": 0.984
   },
   {
    "t": "CLSC4",
    "nome": "CENTRAIS ELET DE SANTA CATARINA S.A.",
    "classe": "acao",
    "i0": 510,
-   "n": 3696,
+   "n": 3697,
    "liqMax": 2600073,
-   "liq": 2520789,
-   "neg": 1.0
+   "liq": 2561453,
+   "neg": 0.984
   },
   {
    "t": "CMDB11",
    "nome": "BTG Teva ações commodities",
    "classe": "etf",
    "i0": 2944,
-   "n": 1262,
+   "n": 1263,
    "liqMax": 1794021,
-   "liq": 300312,
-   "neg": 1.0
+   "liq": 299669,
+   "neg": 0.984
   },
   {
    "t": "CMIG3",
    "nome": "CIA ENERGETICA DE MINAS GERAIS - CEMIG",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 37158145,
-   "liq": 2499633,
-   "neg": 1.0
+   "liq": 2491040,
+   "neg": 0.984
   },
   {
    "t": "CMIG4",
    "nome": "CIA ENERGETICA DE MINAS GERAIS - CEMIG",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 216732413,
-   "liq": 202818656,
-   "neg": 1.0
+   "liq": 198772717,
+   "neg": 0.984
   },
   {
    "t": "CMIN3",
    "nome": "CSN MINERAÇÃO S.A.",
    "classe": "acao",
    "i0": 2752,
-   "n": 1454,
+   "n": 1455,
    "liqMax": 95409197,
-   "liq": 39371678,
-   "neg": 1.0
+   "liq": 37398439,
+   "neg": 0.984
   },
   {
    "t": "COGN3",
    "nome": "COGNA EDUCAÇÃO S.A.",
    "classe": "acao",
    "i0": 544,
-   "n": 3662,
+   "n": 3663,
    "liqMax": 621225805,
-   "liq": 122677744,
-   "neg": 1.0,
+   "liq": 121637718,
+   "neg": 0.984,
    "saltos": [
     [
      "2012-10-23",
@@ -1155,90 +1155,90 @@
    "nome": "Buena Vista bitcoin high income",
    "classe": "etf",
    "i0": 3706,
-   "n": 500,
+   "n": 501,
    "liqMax": 7231674,
-   "liq": 3422504,
-   "neg": 1.0
+   "liq": 3364881,
+   "neg": 0.984
   },
   {
    "t": "CPFE3",
    "nome": "CPFL ENERGIA S.A.",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 148039076,
-   "liq": 95142718,
-   "neg": 1.0
+   "liq": 93405448,
+   "neg": 0.984
   },
   {
    "t": "CPLE3",
    "nome": "CIA PARANAENSE DE ENERGIA - COPEL",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 401571950,
-   "liq": 372399658,
-   "neg": 1.0
+   "liq": 371795684,
+   "neg": 0.984
   },
   {
    "t": "CPTI11",
    "nome": "CAPITANIA FI FINANCEIRO EM COTAS DE FUNDOS INCENTIVADOS DE INVESTIMENTO EM INFRA",
    "classe": "fii",
    "i0": 2799,
-   "n": 1407,
+   "n": 1408,
    "liqMax": 4128722,
-   "liq": 2520989,
-   "neg": 1.0
+   "liq": 2501300,
+   "neg": 0.984
   },
   {
    "t": "CPTR11",
    "nome": "CAPITANIA AGRO S. FUNDO DE I. NAS C. P. DO A. R. LIMITADA",
    "classe": "fii",
    "i0": 3084,
-   "n": 1122,
+   "n": 1123,
    "liqMax": 3064682,
-   "liq": 207067,
-   "neg": 1.0
+   "liq": 188403,
+   "neg": 0.984
   },
   {
    "t": "CPTS11",
    "nome": "CAPITANIA SEC II FII",
    "classe": "fii",
    "i0": 1924,
-   "n": 2282,
+   "n": 2283,
    "liqMax": 12313956,
-   "liq": 7475516,
-   "neg": 1.0
+   "liq": 7438891,
+   "neg": 0.984
   },
   {
    "t": "CPUR11",
    "nome": "CAPITANIA HBC II FII",
    "classe": "fii",
    "i0": 3489,
-   "n": 717,
+   "n": 718,
    "liqMax": 20675734,
-   "liq": 1923145,
-   "neg": 1.0
+   "liq": 1918374,
+   "neg": 0.984
   },
   {
    "t": "CRAA11",
    "nome": "SPARTA FIAGRO FUNDO DE I. NAS CADEIAS P. A. R. LIMITADA",
    "classe": "fii",
    "i0": 3280,
-   "n": 926,
+   "n": 927,
    "liqMax": 1498484,
-   "liq": 474761,
-   "neg": 1.0
+   "liq": 470311,
+   "neg": 0.984
   },
   {
    "t": "CSAN3",
    "nome": "COSAN S.A.",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 278845067,
-   "liq": 166181909,
-   "neg": 1.0,
+   "liq": 164731272,
+   "neg": 0.984,
    "saltos": [
     [
      "2026-10-26",
@@ -1251,70 +1251,70 @@
    "nome": "CRUZEIRO DO SUL EDUCACIONAL S.A.",
    "classe": "acao",
    "i0": 2747,
-   "n": 1459,
+   "n": 1460,
    "liqMax": 13650096,
-   "liq": 2944032,
-   "neg": 1.0
+   "liq": 2921688,
+   "neg": 0.984
   },
   {
    "t": "CSMG3",
    "nome": "CIA SANEAMENTO DE MINAS GERAIS-COPASA MG",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
-   "liqMax": 328432495,
-   "liq": 323351206,
-   "neg": 1.0
+   "n": 4206,
+   "liqMax": 328434651,
+   "liq": 325555748,
+   "neg": 0.984
   },
   {
    "t": "CSNA3",
    "nome": "CIA SIDERURGICA NACIONAL",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 628496933,
-   "liq": 113622771,
-   "neg": 1.0
+   "liq": 108213022,
+   "neg": 0.984
   },
   {
    "t": "CURY3",
    "nome": "CURY CONSTRUTORA E INCORPORADORA S.A.",
    "classe": "acao",
    "i0": 2652,
-   "n": 1554,
+   "n": 1555,
    "liqMax": 168749397,
-   "liq": 152727261,
-   "neg": 1.0
+   "liq": 147506451,
+   "neg": 0.984
   },
   {
    "t": "CVCB3",
    "nome": "CVC BRASIL OPERADORA E AGÊNCIA DE VIAGENS S.A.",
    "classe": "acao",
    "i0": 975,
-   "n": 3231,
+   "n": 3232,
    "liqMax": 180238298,
-   "liq": 18005023,
-   "neg": 1.0
+   "liq": 16987827,
+   "neg": 0.984
   },
   {
    "t": "CXSE3",
    "nome": "CAIXA SEGURIDADE PARTICIPAÇÕES S.A.",
    "classe": "acao",
    "i0": 2799,
-   "n": 1407,
+   "n": 1408,
    "liqMax": 185821035,
-   "liq": 170333854,
-   "neg": 1.0
+   "liq": 169323264,
+   "neg": 0.984
   },
   {
    "t": "CYRE3",
    "nome": "CYRELA BRAZIL REALTY S.A.EMPREEND E PART",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 332124200,
-   "liq": 262344249,
-   "neg": 1.0,
+   "liq": 255062211,
+   "neg": 0.984,
    "saltos": [
     [
      "2026-10-26",
@@ -1327,10 +1327,10 @@
    "nome": "CYRELA BRAZIL REALTY S.A.EMPREEND E PART",
    "classe": "acao",
    "i0": 3993,
-   "n": 213,
+   "n": 214,
    "liqMax": 19262284,
-   "liq": 12993259,
-   "neg": 1.0,
+   "liq": 12916715,
+   "neg": 0.984,
    "saltos": [
     [
      "2026-10-26",
@@ -1343,10 +1343,10 @@
    "nome": "DIAGNOSTICOS DA AMERICA S.A.",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 43869789,
-   "liq": 6928654,
-   "neg": 1.0,
+   "liq": 6871677,
+   "neg": 0.984,
    "saltos": [
     [
      "2021-04-07",
@@ -1363,50 +1363,50 @@
    "nome": "BTG debêntures DI",
    "classe": "etf",
    "i0": 3084,
-   "n": 1122,
+   "n": 1123,
    "liqMax": 9181154,
-   "liq": 5874341,
-   "neg": 1.0
+   "liq": 5821356,
+   "neg": 0.984
   },
   {
    "t": "DEFI11",
    "nome": "Hashdex DeFi",
    "classe": "etf",
    "i0": 3000,
-   "n": 1206,
+   "n": 1207,
    "liqMax": 1127324,
-   "liq": 240536,
-   "neg": 1.0
+   "liq": 238818,
+   "neg": 0.984
   },
   {
    "t": "DESK3",
    "nome": "DESKTOP S.A.",
    "classe": "acao",
    "i0": 2856,
-   "n": 1350,
+   "n": 1351,
    "liqMax": 24812243,
-   "liq": 11218301,
-   "neg": 1.0
+   "liq": 11113106,
+   "neg": 0.984
   },
   {
    "t": "DEVA11",
    "nome": "DEVANT RECEBÍVEIS IMOBILIÁRIOS FII",
    "classe": "fii",
    "i0": 3487,
-   "n": 719,
+   "n": 720,
    "liqMax": 1601380,
-   "liq": 402903,
-   "neg": 1.0
+   "liq": 390715,
+   "neg": 0.984
   },
   {
    "t": "DEXP3",
    "nome": "DEXXOS PARTICIPAÇÕES S.A.",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 12418753,
-   "liq": 1094769,
-   "neg": 1.0,
+   "liq": 1086792,
+   "neg": 0.984,
    "saltos": [
     [
      "2011-07-19",
@@ -1431,60 +1431,60 @@
    "nome": "DIRECIONAL ENGENHARIA S.A.",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 157924257,
-   "liq": 139212958,
-   "neg": 1.0
+   "liq": 135923518,
+   "neg": 0.984
   },
   {
    "t": "DIVD11",
    "nome": "It Now IDIV Renda (distribui)",
    "classe": "etf",
    "i0": 3575,
-   "n": 631,
+   "n": 632,
    "liqMax": 3118672,
-   "liq": 2053887,
-   "neg": 1.0
+   "liq": 2032510,
+   "neg": 0.984
   },
   {
    "t": "DIVO11",
    "nome": "It Now IDIV",
    "classe": "etf",
    "i0": 516,
-   "n": 3690,
+   "n": 3691,
    "liqMax": 49443970,
-   "liq": 46657821,
-   "neg": 1.0
+   "liq": 46441063,
+   "neg": 0.984
   },
   {
    "t": "DOLA11",
    "nome": "BB dólar futuro",
    "classe": "etf",
    "i0": 3897,
-   "n": 309,
+   "n": 310,
    "liqMax": 10420595,
-   "liq": 10350223,
-   "neg": 1.0
+   "liq": 10300456,
+   "neg": 0.984
   },
   {
    "t": "DOLB11",
    "nome": "BTG cambial",
    "classe": "etf",
    "i0": 3897,
-   "n": 309,
+   "n": 310,
    "liqMax": 2028218,
-   "liq": 1913504,
-   "neg": 1.0
+   "liq": 1913332,
+   "neg": 0.984
   },
   {
    "t": "DXCO3",
    "nome": "DEXCO S.A.",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 64807053,
-   "liq": 24866853,
-   "neg": 1.0,
+   "liq": 24816110,
+   "neg": 0.984,
    "saltos": [
     [
      "2026-10-26",
@@ -1497,20 +1497,20 @@
    "nome": "iShares carbono eficiente",
    "classe": "etf",
    "i0": 608,
-   "n": 3598,
+   "n": 3599,
    "liqMax": 2367296,
-   "liq": 136706,
-   "neg": 0.937
+   "liq": 136696,
+   "neg": 0.921
   },
   {
    "t": "ECOR3",
    "nome": "ECORODOVIAS INFRAESTRUTURA E LOGÍSTICA S.A.",
    "classe": "acao",
    "i0": 61,
-   "n": 4145,
+   "n": 4146,
    "liqMax": 159747846,
-   "liq": 134544542,
-   "neg": 1.0,
+   "liq": 132770659,
+   "neg": 0.984,
    "saltos": [
     [
      "2026-10-26",
@@ -1523,130 +1523,130 @@
    "nome": "ECOAGRO I FIAGRO - RESPONSABILIDADE LIMITADA",
    "classe": "fii",
    "i0": 2986,
-   "n": 1220,
+   "n": 1221,
    "liqMax": 1352783,
-   "liq": 776367,
-   "neg": 1.0
+   "liq": 772226,
+   "neg": 0.984
   },
   {
    "t": "EGIE3",
    "nome": "ENGIE BRASIL ENERGIA S.A.",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 126381246,
-   "liq": 95771332,
-   "neg": 1.0
+   "liq": 96785656,
+   "neg": 0.984
   },
   {
    "t": "ELAS11",
    "nome": "Safra mulheres na liderança",
    "classe": "etf",
    "i0": 3010,
-   "n": 1196,
+   "n": 1197,
    "liqMax": 1579741,
-   "liq": 127366,
-   "neg": 1.0
+   "liq": 122707,
+   "neg": 0.984
   },
   {
    "t": "EMBJ3",
    "nome": "EMBRAER S.A.",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 695121251,
-   "liq": 683759028,
-   "neg": 1.0
+   "liq": 678210341,
+   "neg": 0.984
   },
   {
    "t": "ENEV3",
    "nome": "ENEVA S.A",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 449042015,
-   "liq": 359803775,
-   "neg": 1.0
+   "liq": 353717179,
+   "neg": 0.984
   },
   {
    "t": "ENGI11",
    "nome": "ENERGISA S.A.",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 276110383,
-   "liq": 271770048,
-   "neg": 1.0
+   "liq": 267276424,
+   "neg": 0.984
   },
   {
    "t": "EQTL3",
    "nome": "EQUATORIAL S.A.",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 639484595,
-   "liq": 606245878,
-   "neg": 1.0
+   "liq": 606635273,
+   "neg": 0.984
   },
   {
    "t": "ESGB11",
    "nome": "BTG S&P/B3 Brazil ESG",
    "classe": "etf",
    "i0": 2661,
-   "n": 1545,
+   "n": 1546,
    "liqMax": 1135813,
-   "liq": 8240,
-   "neg": 1.0
+   "liq": 7854,
+   "neg": 0.984
   },
   {
    "t": "ESPA3",
    "nome": "MPM CORPÓREOS S.A.",
    "classe": "acao",
    "i0": 2742,
-   "n": 1464,
+   "n": 1465,
    "liqMax": 32065736,
-   "liq": 925847,
-   "neg": 1.0
+   "liq": 936857,
+   "neg": 0.984
   },
   {
    "t": "ETHE11",
    "nome": "Hashdex ethereum",
    "classe": "etf",
    "i0": 2874,
-   "n": 1332,
+   "n": 1333,
    "liqMax": 26155894,
-   "liq": 5312785,
-   "neg": 1.0
+   "liq": 5230542,
+   "neg": 0.984
   },
   {
    "t": "EUCA4",
    "nome": "EUCATEX S.A. INDUSTRIA E COMERCIO",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 3857572,
-   "liq": 1435900,
-   "neg": 1.0
+   "liq": 1406935,
+   "neg": 0.984
   },
   {
    "t": "EVEN3",
    "nome": "EVEN CONSTRUTORA E INCORPORADORA S.A.",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 38329315,
-   "liq": 6591716,
-   "neg": 1.0
+   "liq": 6482348,
+   "neg": 0.984
   },
   {
    "t": "EZTC3",
    "nome": "EZ TEC EMPREEND. E PARTICIPACOES S.A.",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 123482169,
-   "liq": 62358217,
-   "neg": 1.0,
+   "liq": 61144846,
+   "neg": 0.984,
    "saltos": [
     [
      "2026-10-26",
@@ -1659,70 +1659,70 @@
    "nome": "CIA FERRO LIGAS DA BAHIA - FERBASA",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 34633278,
-   "liq": 7284391,
-   "neg": 1.0
+   "liq": 6947829,
+   "neg": 0.984
   },
   {
    "t": "FGAA11",
    "nome": "FG AGRO FI NAS CADEIAS PROD AGROIND FIAGRO IMOBILIARIO",
    "classe": "fii",
    "i0": 3248,
-   "n": 958,
+   "n": 959,
    "liqMax": 1697277,
-   "liq": 738645,
-   "neg": 1.0
+   "liq": 733354,
+   "neg": 0.984
   },
   {
    "t": "FIGS11",
    "nome": "GENERAL SHOPPING ATIVO E RENDA FUNDO DE INVEST IMOB",
    "classe": "fii",
    "i0": 1135,
-   "n": 3071,
+   "n": 3072,
    "liqMax": 1204588,
-   "liq": 165490,
-   "neg": 1.0
+   "liq": 157065,
+   "neg": 0.984
   },
   {
    "t": "FIIB11",
    "nome": "F.I.I. INDUSTRIAL DO BRASIL RESPONSABILIDADE LIMITADA",
    "classe": "fii",
    "i0": 1136,
-   "n": 3070,
+   "n": 3071,
    "liqMax": 1081042,
-   "liq": 214557,
-   "neg": 1.0
+   "liq": 211539,
+   "neg": 0.984
   },
   {
    "t": "FIND11",
    "nome": "It Now financeiro",
    "classe": "etf",
    "i0": 309,
-   "n": 3897,
+   "n": 3898,
    "liqMax": 18991518,
-   "liq": 11318447,
-   "neg": 1.0
+   "liq": 11297862,
+   "neg": 0.984
   },
   {
    "t": "FIQE3",
    "nome": "UNIFIQUE TELECOMUNICAÇÕES S.A.",
    "classe": "acao",
    "i0": 2861,
-   "n": 1345,
+   "n": 1346,
    "liqMax": 11155292,
-   "liq": 10969179,
-   "neg": 1.0
+   "liq": 11074783,
+   "neg": 0.984
   },
   {
    "t": "FIXA11",
    "nome": "BB prefixado (futuro de DI 3 anos)",
    "classe": "etf",
    "i0": 2150,
-   "n": 2056,
+   "n": 2057,
    "liqMax": 1497029,
-   "liq": 196308,
-   "neg": 1.0,
+   "liq": 193557,
+   "neg": 0.984,
    "saltos": [
     [
      "2026-01-08",
@@ -1735,20 +1735,20 @@
    "nome": "FLEURY S.A.",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 144803862,
-   "liq": 129054170,
-   "neg": 1.0
+   "liq": 128083060,
+   "neg": 0.984
   },
   {
    "t": "FRAS3",
    "nome": "FRASLE MOBILITY S.A.",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 13750621,
-   "liq": 9062023,
-   "neg": 1.0,
+   "liq": 8951108,
+   "neg": 0.984,
    "saltos": [
     [
      "2012-03-06",
@@ -1785,40 +1785,40 @@
    "nome": "FII GUARDIAN MULTIESTRATÉGIA",
    "classe": "fii",
    "i0": 3489,
-   "n": 717,
+   "n": 718,
    "liqMax": 1186035,
-   "liq": 246998,
-   "neg": 1.0
+   "liq": 240793,
+   "neg": 0.984
   },
   {
    "t": "GARE11",
    "nome": "FII GUARDIAL LOGISTICA",
    "classe": "fii",
    "i0": 3508,
-   "n": 698,
+   "n": 699,
    "liqMax": 18192423,
-   "liq": 6888812,
-   "neg": 1.0
+   "liq": 6851248,
+   "neg": 0.984
   },
   {
    "t": "GENB11",
    "nome": "BTG S&P/B3 Ingenius",
    "classe": "etf",
    "i0": 2858,
-   "n": 1348,
+   "n": 1349,
    "liqMax": 1283744,
-   "liq": 166828,
-   "neg": 1.0
+   "liq": 166654,
+   "neg": 0.984
   },
   {
    "t": "GFSA3",
    "nome": "GAFISA S.A.",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 79603992,
-   "liq": 1632018,
-   "neg": 1.0,
+   "liq": 1569541,
+   "neg": 0.984,
    "saltos": [
     [
      "2023-01-02",
@@ -1843,150 +1843,150 @@
    "nome": "GERDAU S.A.",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 9750184,
-   "liq": 808735,
-   "neg": 1.0
+   "liq": 803215,
+   "neg": 0.984
   },
   {
    "t": "GGBR4",
    "nome": "GERDAU S.A.",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 502488978,
-   "liq": 295109046,
-   "neg": 1.0
+   "liq": 291879171,
+   "neg": 0.984
   },
   {
    "t": "GGPS3",
    "nome": "GPS PARTICIPAÇÕES E EMPREENDIMENTOS S.A.",
    "classe": "acao",
    "i0": 2797,
-   "n": 1409,
+   "n": 1410,
    "liqMax": 105866135,
-   "liq": 88235636,
-   "neg": 1.0
+   "liq": 87645977,
+   "neg": 0.984
   },
   {
    "t": "GLDX11",
    "nome": "Investo ouro",
    "classe": "etf",
    "i0": 3837,
-   "n": 369,
+   "n": 370,
    "liqMax": 1531299,
-   "liq": 508283,
-   "neg": 1.0
+   "liq": 504524,
+   "neg": 0.984
   },
   {
    "t": "GMAT3",
    "nome": "GRUPO MATEUS S.A.",
    "classe": "acao",
    "i0": 2667,
-   "n": 1539,
+   "n": 1540,
    "liqMax": 72761260,
-   "liq": 33779104,
-   "neg": 1.0
+   "liq": 33486599,
+   "neg": 0.984
   },
   {
    "t": "GOAU3",
    "nome": "METALURGICA GERDAU S.A.",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 2835181,
-   "liq": 585246,
-   "neg": 1.0
+   "liq": 581712,
+   "neg": 0.984
   },
   {
    "t": "GOAU4",
    "nome": "METALURGICA GERDAU S.A.",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 165180011,
-   "liq": 143601403,
-   "neg": 1.0
+   "liq": 138961921,
+   "neg": 0.984
   },
   {
    "t": "GOLD11",
    "nome": "Trend ouro",
    "classe": "etf",
    "i0": 2708,
-   "n": 1498,
+   "n": 1499,
    "liqMax": 67436956,
-   "liq": 29839082,
-   "neg": 1.0
+   "liq": 29539972,
+   "neg": 0.984
   },
   {
    "t": "GOVE11",
    "nome": "It Now governança",
    "classe": "etf",
    "i0": 457,
-   "n": 3749,
+   "n": 3750,
    "liqMax": 1544341,
-   "liq": 60638,
-   "neg": 1.0
+   "liq": 60608,
+   "neg": 0.984
   },
   {
    "t": "GPCA11",
    "nome": "Grão Tesouro IPCA 2 anos",
    "classe": "etf",
    "i0": 4096,
-   "n": 110,
+   "n": 111,
    "liqMax": 5458928,
-   "liq": 4901992,
-   "neg": 1.0
+   "liq": 4849747,
+   "neg": 0.984
   },
   {
    "t": "GPUS11",
    "nome": "Investo GP S&P 500",
    "classe": "etf",
    "i0": 3897,
-   "n": 309,
+   "n": 310,
    "liqMax": 2635617,
-   "liq": 2630352,
-   "neg": 1.0
+   "liq": 2613632,
+   "neg": 0.984
   },
   {
    "t": "GRND3",
    "nome": "GRENDENE S.A.",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 29075127,
-   "liq": 12349891,
-   "neg": 1.0
+   "liq": 12340993,
+   "neg": 0.984
   },
   {
    "t": "GTWR11",
    "nome": "FUNDO DE INVESTIMENTO IMOBILIÁRIO GREEN TOWERS",
    "classe": "fii",
    "i0": 2341,
-   "n": 1865,
+   "n": 1866,
    "liqMax": 3834550,
-   "liq": 1021348,
-   "neg": 1.0
+   "liq": 999972,
+   "neg": 0.984
   },
   {
    "t": "HABT11",
    "nome": "HABITAT RECEBÍVEIS PULVERIZADOS FII RL",
    "classe": "fii",
    "i0": 2370,
-   "n": 1836,
+   "n": 1837,
    "liqMax": 4322698,
-   "liq": 923967,
-   "neg": 1.0
+   "liq": 928397,
+   "neg": 0.984
   },
   {
    "t": "HAPV3",
    "nome": "HAPVIDA PARTICIPAÇÕES E INVESTIMENTOS S.A.",
    "classe": "acao",
    "i0": 2057,
-   "n": 2149,
+   "n": 2150,
    "liqMax": 472115938,
-   "liq": 84994161,
-   "neg": 1.0,
+   "liq": 84053278,
+   "neg": 0.984,
    "saltos": [
     [
      "2025-11-13",
@@ -2003,270 +2003,270 @@
    "nome": "Hashdex Nasdaq Crypto",
    "classe": "etf",
    "i0": 2795,
-   "n": 1411,
+   "n": 1412,
    "liqMax": 96496877,
-   "liq": 16460099,
-   "neg": 1.0
+   "liq": 16342200,
+   "neg": 0.984
   },
   {
    "t": "HBOR3",
    "nome": "HELBOR EMPREENDIMENTOS S.A.",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 64530924,
-   "liq": 2320796,
-   "neg": 1.0
+   "liq": 2299423,
+   "neg": 0.984
   },
   {
    "t": "HBRE3",
    "nome": "HBR REALTY EMPREENDIMENTOS IMOBILIÁRIOS S.A.",
    "classe": "acao",
    "i0": 2735,
-   "n": 1471,
+   "n": 1472,
    "liqMax": 4506803,
-   "liq": 3043296,
-   "neg": 1.0
+   "liq": 3037908,
+   "neg": 0.984
   },
   {
    "t": "HBSA3",
    "nome": "HIDROVIAS DO BRASIL S.A.",
    "classe": "acao",
    "i0": 2656,
-   "n": 1550,
+   "n": 1551,
    "liqMax": 50653128,
-   "liq": 7355625,
-   "neg": 1.0
+   "liq": 7392771,
+   "neg": 0.984
   },
   {
    "t": "HCTR11",
    "nome": "FII HECTARE CE",
    "classe": "fii",
    "i0": 2353,
-   "n": 1853,
+   "n": 1854,
    "liqMax": 12666113,
-   "liq": 499217,
-   "neg": 1.0
+   "liq": 486716,
+   "neg": 0.984
   },
   {
    "t": "HFOF11",
    "nome": "HEDGE TOP FOFII 3 FUNDO DE INVESTIMENTO IMOBILIÁRIO",
    "classe": "fii",
    "i0": 2018,
-   "n": 2188,
+   "n": 2189,
    "liqMax": 6282493,
-   "liq": 2313960,
-   "neg": 1.0
+   "liq": 2347448,
+   "neg": 0.984
   },
   {
    "t": "HGBL11",
    "nome": "HEDGE BRASIL LOGÍSTICO INDUSTRIAL FII DE RESP LIMITADA",
    "classe": "fii",
    "i0": 3536,
-   "n": 670,
+   "n": 671,
    "liqMax": 1238481,
-   "liq": 452874,
-   "neg": 1.0
+   "liq": 449763,
+   "neg": 0.984
   },
   {
    "t": "HGBS11",
    "nome": "HEDGE BRASIL SHOPPING FUNDO DE INVESTIMENTO IMOBILIÁRIO",
    "classe": "fii",
    "i0": 542,
-   "n": 3664,
+   "n": 3665,
    "liqMax": 13010492,
-   "liq": 7048423,
-   "neg": 1.0
+   "liq": 7095029,
+   "neg": 0.984
   },
   {
    "t": "HGCR11",
    "nome": "PÁTRIA RECEBÍVEIS IMOBILIÁRIOS - FII",
    "classe": "fii",
    "i0": 1135,
-   "n": 3071,
+   "n": 3072,
    "liqMax": 5970899,
-   "liq": 3141622,
-   "neg": 1.0
+   "liq": 3111524,
+   "neg": 0.984
   },
   {
    "t": "HGLG11",
    "nome": "PÁTRIA LOG - FUNDO DE INVESTIMENTO IMOBILIÁRIO",
    "classe": "fii",
    "i0": 289,
-   "n": 3917,
+   "n": 3918,
    "liqMax": 22012899,
-   "liq": 18830525,
-   "neg": 1.0
+   "liq": 18245127,
+   "neg": 0.984
   },
   {
    "t": "HGRE11",
    "nome": "PÁTRIA ESCRITÓRIOS FUNDO DE INVESTIMENTO IMOBILIÁRIO",
    "classe": "fii",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 9318777,
-   "liq": 2577745,
-   "neg": 1.0
+   "liq": 2579181,
+   "neg": 0.984
   },
   {
    "t": "HGRU11",
    "nome": "PÁTRIA RENDA URBANA - FUNDO DE INVESTIMENTO IMOBILIÁRIO",
    "classe": "fii",
    "i0": 2120,
-   "n": 2086,
+   "n": 2087,
    "liqMax": 9805779,
-   "liq": 7598875,
-   "neg": 1.0
+   "liq": 6984771,
+   "neg": 0.984
   },
   {
    "t": "HIGH11",
    "nome": "Nu Ibov smart high beta",
    "classe": "etf",
    "i0": 3644,
-   "n": 562,
+   "n": 563,
    "liqMax": 10271346,
-   "liq": 10188819,
-   "neg": 1.0
+   "liq": 10123846,
+   "neg": 0.984
   },
   {
    "t": "HODL11",
    "nome": "Investo bitcoin",
    "classe": "etf",
    "i0": 3897,
-   "n": 309,
+   "n": 310,
    "liqMax": 5098545,
-   "liq": 3359566,
-   "neg": 1.0
+   "liq": 3352520,
+   "neg": 0.984
   },
   {
    "t": "HSAF11",
    "nome": "HSI ATIVOS FINANCEIROS FUNDO DE INVESTIMENTO IMOBILIÁRIO",
    "classe": "fii",
    "i0": 3487,
-   "n": 719,
+   "n": 720,
    "liqMax": 1244446,
-   "liq": 483569,
-   "neg": 1.0
+   "liq": 487277,
+   "neg": 0.984
   },
   {
    "t": "HSLG11",
    "nome": "HSI LOGÍSTICA FUNDO DE INVESTIMENTO IMOBILIÁRIO",
    "classe": "fii",
    "i0": 3487,
-   "n": 719,
+   "n": 720,
    "liqMax": 15391171,
-   "liq": 1473738,
-   "neg": 1.0
+   "liq": 1485442,
+   "neg": 0.984
   },
   {
    "t": "HSML11",
    "nome": "HSI - MALLS FII RESP. LIMITADA",
    "classe": "fii",
    "i0": 2379,
-   "n": 1827,
+   "n": 1828,
    "liqMax": 11024870,
-   "liq": 5711126,
-   "neg": 1.0
+   "liq": 5644520,
+   "neg": 0.984
   },
   {
    "t": "HTMX11",
    "nome": "HOTEL MAXINVEST FII",
    "classe": "fii",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 2172294,
-   "liq": 314185,
-   "neg": 1.0
+   "liq": 310093,
+   "neg": 0.984
   },
   {
    "t": "HYPE3",
    "nome": "HYPERA S.A.",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 194338718,
-   "liq": 99542667,
-   "neg": 1.0
+   "liq": 100290028,
+   "neg": 0.984
   },
   {
    "t": "IB5M11",
    "nome": "It Now IMA-B 5+",
    "classe": "etf",
    "i0": 2405,
-   "n": 1801,
+   "n": 1802,
    "liqMax": 4475581,
-   "liq": 3881526,
-   "neg": 1.0
+   "liq": 3846857,
+   "neg": 0.984
   },
   {
    "t": "IBOB11",
    "nome": "BTG Ibovespa",
    "classe": "etf",
    "i0": 2858,
-   "n": 1348,
+   "n": 1349,
    "liqMax": 12801195,
-   "liq": 10399455,
-   "neg": 1.0
+   "liq": 10328015,
+   "neg": 0.984
   },
   {
    "t": "ICRI11",
    "nome": "ITAÚ CRÉDITO IMOBILIÁRIO IPCA FII",
    "classe": "fii",
    "i0": 3497,
-   "n": 709,
+   "n": 710,
    "liqMax": 1522150,
-   "liq": 768127,
-   "neg": 1.0
+   "liq": 756220,
+   "neg": 0.984
   },
   {
    "t": "IDKA11",
    "nome": "It Now IRF-M P3",
    "classe": "etf",
    "i0": 3897,
-   "n": 309,
+   "n": 310,
    "liqMax": 4708828,
-   "liq": 4708828,
-   "neg": 1.0
+   "liq": 4689993,
+   "neg": 0.984
   },
   {
    "t": "IFRA11",
    "nome": "ITAÚ FIF - CIC FIF INCENTIVADOS EM INFRA RF CRED PRIV - RESP LIMITADA",
    "classe": "fii",
    "i0": 2708,
-   "n": 1498,
+   "n": 1499,
    "liqMax": 3389235,
-   "liq": 2784401,
-   "neg": 1.0
+   "liq": 2742615,
+   "neg": 0.984
   },
   {
    "t": "IFRI11",
    "nome": "ITAÚ FIC DE FUNDOS INCENTIVADOS DE INVEST FINANCEIRO EM INFRAESTR CDI RF CRÉD PR",
    "classe": "fii",
    "i0": 3582,
-   "n": 624,
+   "n": 625,
    "liqMax": 3660620,
-   "liq": 3258954,
-   "neg": 1.0
+   "liq": 3233194,
+   "neg": 0.984
   },
   {
    "t": "IGTI11",
    "nome": "IGUATEMI S.A.",
    "classe": "acao",
    "i0": 2939,
-   "n": 1267,
+   "n": 1268,
    "liqMax": 140001255,
-   "liq": 127163664,
-   "neg": 1.0
+   "liq": 125608596,
+   "neg": 0.984
   },
   {
    "t": "IGTI3",
    "nome": "IGUATEMI S.A.",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 13386939,
-   "liq": 227433,
-   "neg": 1.0,
+   "liq": 236573,
+   "neg": 0.984,
    "saltos": [
     [
      "2017-06-23",
@@ -2287,50 +2287,50 @@
    "nome": "It Now IMA-B",
    "classe": "etf",
    "i0": 2316,
-   "n": 1890,
+   "n": 1891,
    "liqMax": 20205721,
-   "liq": 18594547,
-   "neg": 1.0
+   "liq": 18397397,
+   "neg": 0.984
   },
   {
    "t": "IMBB11",
    "nome": "Bradesco IMA-B",
    "classe": "etf",
    "i0": 2460,
-   "n": 1746,
+   "n": 1747,
    "liqMax": 21727154,
-   "liq": 19996373,
-   "neg": 1.0
+   "liq": 19982769,
+   "neg": 0.984
   },
   {
    "t": "INTB3",
    "nome": "INTELBRAS S.A. IND. DE TELECOMUNICAÇÃO ELETRÔNICA BRASILEIRA",
    "classe": "acao",
    "i0": 2744,
-   "n": 1462,
+   "n": 1463,
    "liqMax": 62701500,
-   "liq": 30848867,
-   "neg": 1.0
+   "liq": 30519466,
+   "neg": 0.984
   },
   {
    "t": "IRBR3",
    "nome": "IRB - BRASIL RESSEGUROS S.A.",
    "classe": "acao",
    "i0": 1875,
-   "n": 2331,
+   "n": 2332,
    "liqMax": 516919585,
-   "liq": 58394377,
-   "neg": 1.0
+   "liq": 57563443,
+   "neg": 0.984
   },
   {
    "t": "IRFM11",
    "nome": "It Now IRF-M",
    "classe": "etf",
    "i0": 2405,
-   "n": 1801,
+   "n": 1802,
    "liqMax": 17134485,
-   "liq": 15277500,
-   "neg": 1.0,
+   "liq": 15179778,
+   "neg": 0.984,
    "saltos": [
     [
      "2025-10-24",
@@ -2347,140 +2347,140 @@
    "nome": "IRIDIUM CRI FII RL",
    "classe": "fii",
    "i0": 3484,
-   "n": 722,
+   "n": 723,
    "liqMax": 7527487,
-   "liq": 3617068,
-   "neg": 1.0
+   "liq": 3556477,
+   "neg": 0.984
   },
   {
    "t": "ISAE4",
    "nome": "ISA ENERGIA BRASIL",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
-   "liqMax": 186731334,
-   "liq": 183618371,
-   "neg": 1.0
+   "n": 4206,
+   "liqMax": 186760175,
+   "liq": 184785878,
+   "neg": 0.984
   },
   {
    "t": "ITRI11",
    "nome": "ITAÚ TOTAL RETURN FUNDO DE INVESTIMENTO IMOBILIÁRIO",
    "classe": "fii",
    "i0": 3615,
-   "n": 591,
+   "n": 592,
    "liqMax": 2297819,
-   "liq": 1183383,
-   "neg": 1.0
+   "liq": 1174512,
+   "neg": 0.984
   },
   {
    "t": "ITSA3",
    "nome": "ITAÚSA S.A.",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 73127627,
-   "liq": 3129422,
-   "neg": 1.0
+   "liq": 3112753,
+   "neg": 0.984
   },
   {
    "t": "ITSA4",
    "nome": "ITAÚSA S.A.",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 555172860,
-   "liq": 471375072,
-   "neg": 1.0
+   "liq": 468285318,
+   "neg": 0.984
   },
   {
    "t": "ITUB3",
    "nome": "ITAU UNIBANCO HOLDING S.A.",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 159857983,
-   "liq": 111675137,
-   "neg": 1.0
+   "liq": 109808025,
+   "neg": 0.984
   },
   {
    "t": "ITUB4",
    "nome": "ITAU UNIBANCO HOLDING S.A.",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 1659192006,
-   "liq": 1467041115,
-   "neg": 1.0
+   "liq": 1451167596,
+   "neg": 0.984
   },
   {
    "t": "IVVB11",
    "nome": "iShares S&P 500",
    "classe": "etf",
    "i0": 1068,
-   "n": 3138,
+   "n": 3139,
    "liqMax": 188943469,
-   "liq": 117743015,
-   "neg": 1.0
+   "liq": 117052158,
+   "neg": 0.984
   },
   {
    "t": "IWMI11",
    "nome": "Buena Vista Russell 2000 high income",
    "classe": "etf",
    "i0": 3706,
-   "n": 500,
+   "n": 501,
    "liqMax": 3426210,
-   "liq": 191811,
-   "neg": 1.0
+   "liq": 189608,
+   "neg": 0.984
   },
   {
    "t": "JALL3",
    "nome": "JALLES MACHADO S.A.",
    "classe": "acao",
    "i0": 2744,
-   "n": 1462,
+   "n": 1463,
    "liqMax": 11961976,
-   "liq": 2467652,
-   "neg": 1.0
+   "liq": 2433317,
+   "neg": 0.984
   },
   {
    "t": "JHSF3",
    "nome": "JHSF PARTICIPACOES S.A.",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 116376531,
-   "liq": 53624869,
-   "neg": 1.0
+   "liq": 50341492,
+   "neg": 0.984
   },
   {
    "t": "JOGO11",
    "nome": "Investo games e e-sports",
    "classe": "etf",
    "i0": 2956,
-   "n": 1250,
+   "n": 1251,
    "liqMax": 3308470,
-   "liq": 149990,
-   "neg": 1.0
+   "liq": 149807,
+   "neg": 0.984
   },
   {
    "t": "JSAF11",
    "nome": "JS ATIVOS FINANCEIROS FUNDO DE INVESTIMENTO IMOBILIÁRIO",
    "classe": "fii",
    "i0": 2997,
-   "n": 1209,
+   "n": 1210,
    "liqMax": 2498452,
-   "liq": 1939121,
-   "neg": 1.0
+   "liq": 1925266,
+   "neg": 0.984
   },
   {
    "t": "JSLG3",
    "nome": "JSL S.A.",
    "classe": "acao",
    "i0": 2645,
-   "n": 1561,
+   "n": 1562,
    "liqMax": 18941959,
-   "liq": 14672761,
-   "neg": 1.0,
+   "liq": 14616621,
+   "neg": 0.984,
    "saltos": [
     [
      "2026-10-26",
@@ -2493,40 +2493,40 @@
    "nome": "JS REAL ESTATE MULTIGESTÃO FUNDO DE INVESTIMENTO IMOBILIÁRIO",
    "classe": "fii",
    "i0": 1135,
-   "n": 3071,
+   "n": 3072,
    "liqMax": 8511583,
-   "liq": 4658636,
-   "neg": 1.0
+   "liq": 4642544,
+   "neg": 0.984
   },
   {
    "t": "JURO11",
    "nome": "SPARTA INFRA FI EM COTAS DE FUNDOS INCENTIVADOS DE INVESTIMENTO EM INFRAESTRUTUR",
    "classe": "fii",
    "i0": 2960,
-   "n": 1246,
+   "n": 1247,
    "liqMax": 7867030,
-   "liq": 4600770,
-   "neg": 1.0
+   "liq": 4520057,
+   "neg": 0.984
   },
   {
    "t": "KDIF11",
    "nome": "KINEA INFRA FIF CIC DE FUNDOS INCENTIVADOS DE INVESTIMENTO EM INFRA RF CRED PRIV",
    "classe": "fii",
    "i0": 3579,
-   "n": 627,
+   "n": 628,
    "liqMax": 5565537,
-   "liq": 4963347,
-   "neg": 1.0
+   "liq": 4918517,
+   "neg": 0.984
   },
   {
    "t": "KEPL3",
    "nome": "KEPLER WEBER S.A.",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 32618085,
-   "liq": 15029987,
-   "neg": 1.0,
+   "liq": 14746746,
+   "neg": 0.984,
    "saltos": [
     [
      "2010-01-11",
@@ -2539,30 +2539,30 @@
    "nome": "FUNDO DE FUNDOS DE INVESTIMENTO IMOBILIÁRIO KINEA FII",
    "classe": "fii",
    "i0": 2261,
-   "n": 1945,
+   "n": 1946,
    "liqMax": 2170827,
-   "liq": 1185600,
-   "neg": 1.0
+   "liq": 1182504,
+   "neg": 0.984
   },
   {
    "t": "KLBN11",
    "nome": "KLABIN S.A.",
    "classe": "acao",
    "i0": 1004,
-   "n": 3202,
+   "n": 3203,
    "liqMax": 221961205,
-   "liq": 125191351,
-   "neg": 1.0
+   "liq": 122821260,
+   "neg": 0.984
   },
   {
    "t": "KLBN3",
    "nome": "KLABIN S.A.",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 4531713,
-   "liq": 3733862,
-   "neg": 1.0,
+   "liq": 3739498,
+   "neg": 0.984,
    "saltos": [
     [
      "2010-12-15",
@@ -2579,100 +2579,100 @@
    "nome": "KLABIN S.A.",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 40020404,
-   "liq": 20064164,
-   "neg": 1.0
+   "liq": 20139285,
+   "neg": 0.984
   },
   {
    "t": "KNCA11",
    "nome": "KINEA CRÉDITO AGRO FIAGRO-IMOBILIÁRIO",
    "classe": "fii",
    "i0": 2978,
-   "n": 1228,
+   "n": 1229,
    "liqMax": 5538823,
-   "liq": 3465113,
-   "neg": 1.0
+   "liq": 3414251,
+   "neg": 0.984
   },
   {
    "t": "KNCR11",
    "nome": "KINEA RENDIMENTOS IMOBILIARIOS FII RESPONSABILIDADE LIMITADA",
    "classe": "fii",
    "i0": 1135,
-   "n": 3071,
+   "n": 3072,
    "liqMax": 31015395,
-   "liq": 29163866,
-   "neg": 1.0
+   "liq": 28879353,
+   "neg": 0.984
   },
   {
    "t": "KNHF11",
    "nome": "KINEA HEDGE FUND FII RESPONSABILIDADE LIMITADA",
    "classe": "fii",
    "i0": 3377,
-   "n": 829,
+   "n": 830,
    "liqMax": 5907073,
-   "liq": 5831780,
-   "neg": 1.0
+   "liq": 5796691,
+   "neg": 0.984
   },
   {
    "t": "KNHY11",
    "nome": "KINEA HIGH YIELD CRI FII RESPONSABILIDADE LIMITADA",
    "classe": "fii",
    "i0": 2130,
-   "n": 2076,
+   "n": 2077,
    "liqMax": 6922401,
-   "liq": 5418879,
-   "neg": 1.0
+   "liq": 5452822,
+   "neg": 0.984
   },
   {
    "t": "KNIP11",
    "nome": "KINEA INDICES DE PREÇOS FII RESPONSABILIDADE LIMITADA",
    "classe": "fii",
    "i0": 1924,
-   "n": 2282,
+   "n": 2283,
    "liqMax": 17089813,
-   "liq": 11462131,
-   "neg": 1.0
+   "liq": 11323539,
+   "neg": 0.984
   },
   {
    "t": "KNRI11",
    "nome": "KINEA RENDA IMOBILIARIA FII RESPONSABILIDADE LIMITADA",
    "classe": "fii",
    "i0": 1135,
-   "n": 3071,
+   "n": 3072,
    "liqMax": 11460973,
-   "liq": 7437736,
-   "neg": 1.0
+   "liq": 7337398,
+   "neg": 0.984
   },
   {
    "t": "KNSC11",
    "nome": "KINEA SECURITIES FII RESPONSABILIDADE LIMITADA",
    "classe": "fii",
    "i0": 3000,
-   "n": 1206,
-   "liqMax": 7472634,
-   "liq": 7363386,
-   "neg": 1.0
+   "n": 1207,
+   "liqMax": 7472646,
+   "liq": 7405910,
+   "neg": 0.984
   },
   {
    "t": "KORE11",
    "nome": "KINEA OPORTUNIDADES REAL ESTATE FII",
    "classe": "fii",
    "i0": 3451,
-   "n": 755,
+   "n": 756,
    "liqMax": 3440426,
-   "liq": 1934277,
-   "neg": 1.0
+   "liq": 1914410,
+   "neg": 0.984
   },
   {
    "t": "LAVV3",
    "nome": "LAVVI EMPREENDIMENTOS IMOBILIÁRIOS S.A.",
    "classe": "acao",
    "i0": 2641,
-   "n": 1565,
+   "n": 1566,
    "liqMax": 15849791,
-   "liq": 14065119,
-   "neg": 1.0,
+   "liq": 13938534,
+   "neg": 0.984,
    "saltos": [
     [
      "2026-10-26",
@@ -2685,90 +2685,90 @@
    "nome": "MAHLE METAL LEVE S.A.",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 30574257,
-   "liq": 19778648,
-   "neg": 1.0
+   "liq": 19754346,
+   "neg": 0.984
   },
   {
    "t": "LFIN11",
    "nome": "BTG letras financeiras",
    "classe": "etf",
    "i0": 3922,
-   "n": 284,
+   "n": 285,
    "liqMax": 6767892,
-   "liq": 4756739,
-   "neg": 1.0
+   "liq": 4728745,
+   "neg": 0.984
   },
   {
    "t": "LFIX11",
    "nome": "Investo letra financeira S1",
    "classe": "etf",
    "i0": 3994,
-   "n": 212,
+   "n": 213,
    "liqMax": 9411510,
-   "liq": 6081896,
-   "neg": 1.0
+   "liq": 5954944,
+   "neg": 0.984
   },
   {
    "t": "LFTB11",
    "nome": "Investo Treasury 760 dias",
    "classe": "etf",
    "i0": 3897,
-   "n": 309,
+   "n": 310,
    "liqMax": 95685253,
-   "liq": 84705780,
-   "neg": 1.0
+   "liq": 83916534,
+   "neg": 0.984
   },
   {
    "t": "LFTS11",
    "nome": "Investo Tesouro Selic",
    "classe": "etf",
    "i0": 3180,
-   "n": 1026,
+   "n": 1027,
    "liqMax": 47898732,
-   "liq": 37520695,
-   "neg": 1.0
+   "liq": 37202435,
+   "neg": 0.984
   },
   {
    "t": "LIFE11",
    "nome": "FII LIFE CAPITAL PARTNERS",
    "classe": "fii",
    "i0": 3170,
-   "n": 1036,
+   "n": 1037,
    "liqMax": 1218733,
-   "liq": 561921,
-   "neg": 1.0
+   "liq": 555649,
+   "neg": 0.984
   },
   {
    "t": "LIGT3",
    "nome": "LIGHT S.A. - EM RECUPERAÇÃO JUDICIAL",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 80116292,
-   "liq": 14170719,
-   "neg": 1.0
+   "liq": 13981390,
+   "neg": 0.984
   },
   {
    "t": "LIQB11",
    "nome": "BTG Teva target 750",
    "classe": "etf",
    "i0": 4116,
-   "n": 90,
+   "n": 91,
    "liqMax": 2025388,
-   "liq": 1534612,
-   "neg": 1.0
+   "liq": 1533916,
+   "neg": 0.984
   },
   {
    "t": "LJQQ3",
    "nome": "LOJAS QUERO QUERO S.A.",
    "classe": "acao",
    "i0": 2623,
-   "n": 1583,
+   "n": 1584,
    "liqMax": 43529210,
-   "liq": 9577536,
-   "neg": 1.0,
+   "liq": 9530928,
+   "neg": 0.984,
    "saltos": [
     [
      "2026-10-26",
@@ -2781,140 +2781,140 @@
    "nome": "LOG COMMERCIAL PROPERTIES E PARTICIPAÇÕES",
    "classe": "acao",
    "i0": 2220,
-   "n": 1986,
+   "n": 1987,
    "liqMax": 25664380,
-   "liq": 22618616,
-   "neg": 1.0
+   "liq": 22060798,
+   "neg": 0.984
   },
   {
    "t": "LREN3",
    "nome": "LOJAS RENNER S.A.",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 473252616,
-   "liq": 301667579,
-   "neg": 1.0
+   "liq": 297908742,
+   "neg": 0.984
   },
   {
    "t": "LVBI11",
    "nome": "VBI LOGISTICO FII RL",
    "classe": "fii",
    "i0": 2528,
-   "n": 1677,
+   "n": 1678,
    "liqMax": 5749245,
-   "liq": 5557662,
-   "neg": 0.952
+   "liq": 5490234,
+   "neg": 0.937
   },
   {
    "t": "LVOL11",
    "nome": "Nu Ibov smart low volatility",
    "classe": "etf",
    "i0": 3644,
-   "n": 562,
+   "n": 563,
    "liqMax": 2624059,
-   "liq": 2077575,
-   "neg": 1.0
+   "liq": 2071974,
+   "neg": 0.984
   },
   {
    "t": "LWSA3",
    "nome": "LWSA S/A",
    "classe": "acao",
    "i0": 2497,
-   "n": 1709,
+   "n": 1710,
    "liqMax": 268680280,
-   "liq": 18973966,
-   "neg": 1.0
+   "liq": 18985146,
+   "neg": 0.984
   },
   {
    "t": "MARG11",
    "nome": "BTG debêntures ultra qualidade",
    "classe": "etf",
    "i0": 3897,
-   "n": 309,
+   "n": 310,
    "liqMax": 1762931,
-   "liq": 1198510,
-   "neg": 1.0
+   "liq": 1196682,
+   "neg": 0.984
   },
   {
    "t": "MATB11",
    "nome": "It Now materiais básicos",
    "classe": "etf",
    "i0": 516,
-   "n": 3690,
+   "n": 3691,
    "liqMax": 4538942,
-   "liq": 4352632,
-   "neg": 1.0
+   "liq": 4311525,
+   "neg": 0.984
   },
   {
    "t": "MATD3",
    "nome": "HOSPITAL MATER DEI S.A.",
    "classe": "acao",
    "i0": 2808,
-   "n": 1398,
+   "n": 1399,
    "liqMax": 14256245,
-   "liq": 1716409,
-   "neg": 1.0
+   "liq": 1688033,
+   "neg": 0.984
   },
   {
    "t": "MBRF3",
    "nome": "MARFRIG GLOBAL FOODS S.A.",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 293311903,
-   "liq": 110922711,
-   "neg": 1.0
+   "liq": 108944153,
+   "neg": 0.984
   },
   {
    "t": "MCCI11",
    "nome": "MAUA CAP RE FII RL",
    "classe": "fii",
    "i0": 2459,
-   "n": 1747,
+   "n": 1748,
    "liqMax": 6556689,
-   "liq": 6193833,
-   "neg": 1.0
+   "liq": 6163276,
+   "neg": 0.984
   },
   {
    "t": "MDIA3",
    "nome": "M.DIAS BRANCO S.A. IND COM DE ALIMENTOS",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 63561317,
-   "liq": 20419148,
-   "neg": 1.0
+   "liq": 20154967,
+   "neg": 0.984
   },
   {
    "t": "MDNE3",
    "nome": "MOURA DUBEUX ENGENHARIA S/A",
    "classe": "acao",
    "i0": 2502,
-   "n": 1704,
+   "n": 1705,
    "liqMax": 53921845,
-   "liq": 45799182,
-   "neg": 1.0
+   "liq": 43846121,
+   "neg": 0.984
   },
   {
    "t": "MELK3",
    "nome": "MELNICK DESENVOLVIMENTO IMOBILIÁRIO S.A.",
    "classe": "acao",
    "i0": 2658,
-   "n": 1548,
+   "n": 1549,
    "liqMax": 6049525,
-   "liq": 2001849,
-   "neg": 1.0
+   "liq": 1990626,
+   "neg": 0.984
   },
   {
    "t": "MFII11",
    "nome": "MÉRITO DESENVOLVIMENTO IMOBILIÁRIO FII",
    "classe": "fii",
    "i0": 1135,
-   "n": 3071,
+   "n": 3072,
    "liqMax": 2956423,
-   "liq": 340038,
-   "neg": 1.0,
+   "liq": 323772,
+   "neg": 0.984,
    "saltos": [
     [
      "2026-08-03",
@@ -2927,10 +2927,10 @@
    "nome": "MAGAZINE LUIZA S.A.",
    "classe": "acao",
    "i0": 328,
-   "n": 3878,
+   "n": 3879,
    "liqMax": 1152232411,
-   "liq": 468908304,
-   "neg": 1.0,
+   "liq": 467957825,
+   "neg": 0.984,
    "saltos": [
     [
      "2026-10-26",
@@ -2943,50 +2943,50 @@
    "nome": "It Now estilo de vida digital",
    "classe": "etf",
    "i0": 2831,
-   "n": 1375,
+   "n": 1376,
    "liqMax": 1829888,
-   "liq": 151624,
-   "neg": 0.968
+   "liq": 151356,
+   "neg": 0.952
   },
   {
    "t": "MILS3",
    "nome": "MILLS LOCAÇÃO, SERVIÇOS E LOGÍSTICA S.A.",
    "classe": "acao",
    "i0": 71,
-   "n": 4135,
+   "n": 4136,
    "liqMax": 22945280,
-   "liq": 22925639,
-   "neg": 1.0
+   "liq": 21514648,
+   "neg": 0.984
   },
   {
    "t": "MLAS3",
    "nome": "GRUPO MULTILASER S.A.",
    "classe": "acao",
    "i0": 2856,
-   "n": 1350,
+   "n": 1351,
    "liqMax": 35016890,
-   "liq": 5492676,
-   "neg": 1.0
+   "liq": 5418012,
+   "neg": 0.984
   },
   {
    "t": "MOTV3",
    "nome": "MOTIVA INFRAESTRUTURA DE MOBILIDADE S.A.",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 339800322,
-   "liq": 315076205,
-   "neg": 1.0
+   "liq": 311813101,
+   "neg": 0.984
   },
   {
    "t": "MOVI3",
    "nome": "MOVIDA PARTICIPACOES SA",
    "classe": "acao",
    "i0": 1828,
-   "n": 2378,
+   "n": 2379,
    "liqMax": 188047828,
-   "liq": 155946404,
-   "neg": 1.0,
+   "liq": 155762993,
+   "neg": 0.984,
    "saltos": [
     [
      "2026-10-26",
@@ -2999,10 +2999,10 @@
    "nome": "MRV ENGENHARIA E PARTICIPACOES S.A.",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 182921756,
-   "liq": 107548398,
-   "neg": 1.0,
+   "liq": 106500822,
+   "neg": 0.984,
    "saltos": [
     [
      "2026-10-26",
@@ -3015,60 +3015,60 @@
    "nome": "MITRE REALTY EMPREENDIMENTOS E PARTICIPAÇÕES S.A.",
    "classe": "acao",
    "i0": 2500,
-   "n": 1706,
+   "n": 1707,
    "liqMax": 16316773,
-   "liq": 3190325,
-   "neg": 1.0
+   "liq": 3169522,
+   "neg": 0.984
   },
   {
    "t": "MULT3",
    "nome": "MULTIPLAN - EMPREEND IMOBILIARIOS S.A.",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 262651515,
-   "liq": 219953237,
-   "neg": 1.0
+   "liq": 215965924,
+   "neg": 0.984
   },
   {
    "t": "MXRF11",
    "nome": "FII MAXI RENDA RL",
    "classe": "fii",
    "i0": 1135,
-   "n": 3071,
+   "n": 3072,
    "liqMax": 25888271,
-   "liq": 22984286,
-   "neg": 1.0
+   "liq": 22421056,
+   "neg": 0.984
   },
   {
    "t": "MYPK3",
    "nome": "IOCHPE MAXION S.A.",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 41646795,
-   "liq": 13145256,
-   "neg": 1.0
+   "liq": 13008119,
+   "neg": 0.984
   },
   {
    "t": "NASD11",
    "nome": "Trend Nasdaq-100",
    "classe": "etf",
    "i0": 2815,
-   "n": 1391,
+   "n": 1392,
    "liqMax": 32208237,
-   "liq": 31793932,
-   "neg": 1.0
+   "liq": 31685193,
+   "neg": 0.984
   },
   {
    "t": "NATU3",
    "nome": "NATURA COSMÉTICOS S.A.",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 162026839,
-   "liq": 84255396,
-   "neg": 1.0,
+   "liq": 82821201,
+   "neg": 0.984,
    "saltos": [
     [
      "2019-09-16",
@@ -3085,70 +3085,70 @@
    "nome": "Nu Renda Ibov Smart Dividendos",
    "classe": "etf",
    "i0": 3404,
-   "n": 802,
+   "n": 803,
    "liqMax": 5418844,
-   "liq": 1330247,
-   "neg": 1.0
+   "liq": 1322213,
+   "neg": 0.984
   },
   {
    "t": "NEWL11",
    "nome": "NEWPORT LOGISTICA FII",
    "classe": "fii",
    "i0": 2470,
-   "n": 1736,
+   "n": 1737,
    "liqMax": 2980170,
-   "liq": 264850,
-   "neg": 1.0
+   "liq": 272022,
+   "neg": 0.984
   },
   {
    "t": "NSDV11",
    "nome": "Nu Ibov Smart Dividendos",
    "classe": "etf",
    "i0": 3404,
-   "n": 802,
+   "n": 803,
    "liqMax": 2970232,
-   "liq": 2236294,
-   "neg": 1.0
+   "liq": 2221879,
+   "neg": 0.984
   },
   {
    "t": "NTNS11",
    "nome": "Investo Tesouro IPCA+ 0-4 anos",
    "classe": "etf",
    "i0": 3331,
-   "n": 875,
+   "n": 876,
    "liqMax": 1459650,
-   "liq": 1201037,
-   "neg": 1.0
+   "liq": 1186432,
+   "neg": 0.984
   },
   {
    "t": "NUCL11",
    "nome": "Investo urânio e nuclear",
    "classe": "etf",
    "i0": 2956,
-   "n": 1250,
+   "n": 1251,
    "liqMax": 6525655,
-   "liq": 240471,
-   "neg": 1.0
+   "liq": 239376,
+   "neg": 0.984
   },
   {
    "t": "OBTC3",
    "nome": "ORANJEBTC S.A. - EDUCAÇÃO E INVESTIMENTO",
    "classe": "acao",
    "i0": 3952,
-   "n": 254,
+   "n": 255,
    "liqMax": 11976717,
-   "liq": 7694003,
-   "neg": 1.0
+   "liq": 7212640,
+   "neg": 0.984
   },
   {
    "t": "ONCO3",
    "nome": "ONCOCLÍNICAS DO BRASIL SERVIÇOS MÉDICOS S.A.",
    "classe": "acao",
    "i0": 2898,
-   "n": 1308,
+   "n": 1309,
    "liqMax": 45946423,
-   "liq": 6249116,
-   "neg": 1.0,
+   "liq": 6195193,
+   "neg": 0.984,
    "saltos": [
     [
      "2026-03-23",
@@ -3161,70 +3161,70 @@
    "nome": "OCEANPACT SERVIÇOS MARITIMOS S.A.",
    "classe": "acao",
    "i0": 2748,
-   "n": 1458,
+   "n": 1459,
    "liqMax": 24478568,
-   "liq": 20014385,
-   "neg": 1.0
+   "liq": 19188109,
+   "neg": 0.984
   },
   {
    "t": "ORVR3",
    "nome": "ORIZON VALORIZAÇÃO DE RESÍDUOS S.A.",
    "classe": "acao",
    "i0": 2749,
-   "n": 1457,
+   "n": 1458,
    "liqMax": 78676834,
-   "liq": 71585446,
-   "neg": 1.0
+   "liq": 72104784,
+   "neg": 0.984
   },
   {
    "t": "OUJP11",
    "nome": "OURINVEST JPP FUNDO DE INVESTIMENTO IMOBILIÁRIO RL",
    "classe": "fii",
    "i0": 1924,
-   "n": 2281,
+   "n": 2282,
    "liqMax": 1166087,
-   "liq": 623038,
-   "neg": 0.937
+   "liq": 614485,
+   "neg": 0.921
   },
   {
    "t": "PACB11",
    "nome": "BTG Tesouro IPCA ultralongo",
    "classe": "etf",
    "i0": 3753,
-   "n": 453,
+   "n": 454,
    "liqMax": 4026705,
-   "liq": 2560431,
-   "neg": 1.0
+   "liq": 2557116,
+   "neg": 0.984
   },
   {
    "t": "PACC11",
    "nome": "BTG IMA-B 5",
    "classe": "etf",
    "i0": 3897,
-   "n": 309,
+   "n": 310,
    "liqMax": 4938706,
-   "liq": 3261016,
-   "neg": 1.0
+   "liq": 3260620,
+   "neg": 0.984
   },
   {
    "t": "PACG11",
    "nome": "BTG IMA-B",
    "classe": "etf",
    "i0": 3897,
-   "n": 309,
+   "n": 310,
    "liqMax": 3032088,
-   "liq": 1235560,
-   "neg": 1.0
+   "liq": 1235059,
+   "neg": 0.984
   },
   {
    "t": "PCAR3",
    "nome": "CIA BRASILEIRA DE DISTRIBUICAO",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 288000826,
-   "liq": 27175426,
-   "neg": 1.0,
+   "liq": 27417953,
+   "neg": 0.984,
    "saltos": [
     [
      "2010-03-08",
@@ -3253,40 +3253,40 @@
    "nome": "PETROLEO BRASILEIRO S.A. PETROBRAS",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 860552797,
-   "liq": 733409385,
-   "neg": 1.0
+   "liq": 724272485,
+   "neg": 0.984
   },
   {
    "t": "PETR4",
    "nome": "PETROLEO BRASILEIRO S.A. PETROBRAS",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 3152709206,
-   "liq": 2482866937,
-   "neg": 1.0
+   "liq": 2474448992,
+   "neg": 0.984
   },
   {
    "t": "PFRM3",
    "nome": "PROFARMA DISTRIB PROD FARMACEUTICOS S.A.",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 6856422,
-   "liq": 1827208,
-   "neg": 1.0
+   "liq": 1841840,
+   "neg": 0.984
   },
   {
    "t": "PGMN3",
    "nome": "EMPREENDIMENTOS PAGUE MENOS S.A.",
    "classe": "acao",
    "i0": 2641,
-   "n": 1565,
+   "n": 1566,
    "liqMax": 52536449,
-   "liq": 47404296,
-   "neg": 1.0,
+   "liq": 47068125,
+   "neg": 0.984,
    "saltos": [
     [
      "2026-10-26",
@@ -3299,40 +3299,40 @@
    "nome": "It Now IBrX-50",
    "classe": "etf",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 29593421,
-   "liq": 3378964,
-   "neg": 1.0
+   "liq": 3364832,
+   "neg": 0.984
   },
   {
    "t": "PINE4",
    "nome": "BCO PINE S.A",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 18988149,
-   "liq": 15498968,
-   "neg": 1.0
+   "liq": 15462297,
+   "neg": 0.984
   },
   {
    "t": "PLPL3",
    "nome": "PLANO & PLANO DESENVOLVIMENTO IMOBILIÁRIO S.A.",
    "classe": "acao",
    "i0": 2651,
-   "n": 1555,
+   "n": 1556,
    "liqMax": 58966394,
-   "liq": 22506387,
-   "neg": 1.0
+   "liq": 22096476,
+   "neg": 0.984
   },
   {
    "t": "PMAM3",
    "nome": "PARANAPANEMA S.A. - EM RECUPERAÇÃO JUDICIAL",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 16950466,
-   "liq": 3694015,
-   "neg": 1.0,
+   "liq": 3454044,
+   "neg": 0.984,
    "saltos": [
     [
      "2025-01-08",
@@ -3353,70 +3353,70 @@
    "nome": "DIMED S.A. DISTRIBUIDORA DE MEDICAMENTOS",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 20314218,
-   "liq": 14935408,
-   "neg": 1.0
+   "liq": 14833049,
+   "neg": 0.984
   },
   {
    "t": "POMO3",
    "nome": "MARCOPOLO S.A.",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 10976494,
-   "liq": 9786862,
-   "neg": 1.0
+   "liq": 9468464,
+   "neg": 0.984
   },
   {
    "t": "POMO4",
    "nome": "MARCOPOLO S.A.",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 120057116,
-   "liq": 92746979,
-   "neg": 1.0
+   "liq": 89934415,
+   "neg": 0.984
   },
   {
    "t": "PORD11",
    "nome": "POLO CREDITO IMOBILIARIO - FUNDO DE INVESTIMENTO IMOBILIARIO",
    "classe": "fii",
    "i0": 1136,
-   "n": 3070,
+   "n": 3071,
    "liqMax": 5951452,
-   "liq": 696159,
-   "neg": 1.0
+   "liq": 694423,
+   "neg": 0.984
   },
   {
    "t": "POSI3",
    "nome": "POSITIVO TECNOLOGIA S.A.",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 126225903,
-   "liq": 5026803,
-   "neg": 1.0
+   "liq": 5012101,
+   "neg": 0.984
   },
   {
    "t": "PQDP11",
    "nome": "PDPSC FII",
    "classe": "fii",
    "i0": 1135,
-   "n": 3071,
+   "n": 3072,
    "liqMax": 2809614,
-   "liq": 632019,
-   "neg": 1.0
+   "liq": 630987,
+   "neg": 0.984
   },
   {
    "t": "PRIO3",
    "nome": "PRIO S.A.",
    "classe": "acao",
    "i0": 202,
-   "n": 4004,
+   "n": 4005,
    "liqMax": 975575219,
-   "liq": 593179175,
-   "neg": 1.0,
+   "liq": 582669514,
+   "neg": 0.984,
    "saltos": [
     [
      "2015-01-22",
@@ -3433,129 +3433,129 @@
    "nome": "PRINER SERVIÇOS INDUSTRIAIS S.A.",
    "classe": "acao",
    "i0": 2504,
-   "n": 1702,
+   "n": 1703,
    "liqMax": 16353654,
-   "liq": 13704815,
-   "neg": 1.0
+   "liq": 13409145,
+   "neg": 0.984
   },
   {
    "t": "PSSA3",
    "nome": "PORTO SEGURO S.A.",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 133446093,
-   "liq": 126361722,
-   "neg": 1.0
+   "liq": 125593313,
+   "neg": 0.984
   },
   {
    "t": "PTBL3",
    "nome": "PBG S/A",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 59216320,
-   "liq": 1136364,
-   "neg": 1.0
+   "liq": 1114482,
+   "neg": 0.984
   },
   {
    "t": "PVBI11",
    "nome": "VBI PRIME FII RL",
    "classe": "fii",
    "i0": 3485,
-   "n": 721,
+   "n": 722,
    "liqMax": 7553956,
-   "liq": 6124195,
-   "neg": 1.0
+   "liq": 6087782,
+   "neg": 0.984
   },
   {
    "t": "QBTC11",
    "nome": "QR bitcoin",
    "classe": "etf",
    "i0": 2836,
-   "n": 1370,
+   "n": 1371,
    "liqMax": 15646107,
-   "liq": 4234153,
-   "neg": 1.0
+   "liq": 4213167,
+   "neg": 0.984
   },
   {
    "t": "QETH11",
    "nome": "QR ethereum",
    "classe": "etf",
    "i0": 2864,
-   "n": 1342,
+   "n": 1343,
    "liqMax": 7629821,
-   "liq": 492469,
-   "neg": 1.0
+   "liq": 489141,
+   "neg": 0.984
   },
   {
    "t": "QQQI11",
    "nome": "Buena Vista Nasdaq-100 high income",
    "classe": "etf",
    "i0": 3897,
-   "n": 309,
+   "n": 310,
    "liqMax": 4612106,
-   "liq": 4564213,
-   "neg": 1.0
+   "liq": 4531955,
+   "neg": 0.984
   },
   {
    "t": "QQQQ11",
    "nome": "Buena Vista V (Nasdaq-100)",
    "classe": "etf",
    "i0": 3710,
-   "n": 496,
+   "n": 497,
    "liqMax": 2400813,
-   "liq": 174091,
-   "neg": 1.0
+   "liq": 173604,
+   "neg": 0.984
   },
   {
    "t": "QSOL11",
    "nome": "QR solana",
    "classe": "etf",
    "i0": 3632,
-   "n": 574,
+   "n": 575,
    "liqMax": 3928770,
-   "liq": 357495,
-   "neg": 1.0
+   "liq": 322632,
+   "neg": 0.984
   },
   {
    "t": "QUAL3",
    "nome": "QUALICORP CONSULTORIA E CORRETORA DE SEGUROS S.A.",
    "classe": "acao",
    "i0": 369,
-   "n": 3837,
+   "n": 3838,
    "liqMax": 167000086,
-   "liq": 8971710,
-   "neg": 1.0
+   "liq": 8873366,
+   "neg": 0.984
   },
   {
    "t": "RADL3",
    "nome": "RAIA DROGASIL S.A.",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 265326046,
-   "liq": 250846196,
-   "neg": 1.0
+   "liq": 247416005,
+   "neg": 0.984
   },
   {
    "t": "RAIL3",
    "nome": "RUMO S.A.",
    "classe": "acao",
    "i0": 1299,
-   "n": 2907,
+   "n": 2908,
    "liqMax": 349343821,
-   "liq": 264496573,
-   "neg": 1.0
+   "liq": 262195599,
+   "neg": 0.984
   },
   {
    "t": "RAIZ4",
    "nome": "RAÍZEN S.A.",
    "classe": "acao",
    "i0": 2866,
-   "n": 1339,
-   "liqMax": 166280578,
-   "liq": 166280578,
+   "n": 1340,
+   "liqMax": 179685078,
+   "liq": 179685078,
    "neg": 1.0,
    "saltos": [
     [
@@ -3573,10 +3573,10 @@
    "nome": "IRANI PAPEL E EMBALAGEM S.A.",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 20930162,
-   "liq": 8115161,
-   "neg": 1.0,
+   "liq": 8049867,
+   "neg": 0.984,
    "saltos": [
     [
      "2018-10-19",
@@ -3593,10 +3593,10 @@
    "nome": "RANDONCORP S.A.",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 56939648,
-   "liq": 24457423,
-   "neg": 1.0,
+   "liq": 24203228,
+   "neg": 0.984,
    "saltos": [
     [
      "2026-10-26",
@@ -3609,60 +3609,60 @@
    "nome": "RIO BRAVO FUNDOS DE INVESTIMENTO IMOBILIÁRIO - FII",
    "classe": "fii",
    "i0": 2592,
-   "n": 1614,
+   "n": 1615,
    "liqMax": 1245773,
-   "liq": 264383,
-   "neg": 1.0
+   "liq": 259414,
+   "neg": 0.984
   },
   {
    "t": "RBRL11",
    "nome": "PÁTRIA LOGÍSTICA II FII",
    "classe": "fii",
    "i0": 2999,
-   "n": 1207,
+   "n": 1208,
    "liqMax": 1605263,
-   "liq": 1338552,
-   "neg": 1.0
+   "liq": 1338024,
+   "neg": 0.984
   },
   {
    "t": "RBRP11",
    "nome": "FUNDO DE INVESTIMENTO IMOBILIARIO PÁTRIA PROPERTIES",
    "classe": "fii",
    "i0": 2133,
-   "n": 2073,
+   "n": 2074,
    "liqMax": 3722621,
-   "liq": 1196759,
-   "neg": 1.0
+   "liq": 1199004,
+   "neg": 0.984
   },
   {
    "t": "RBRR11",
    "nome": "PATRIA HIGH G FII",
    "classe": "fii",
    "i0": 2062,
-   "n": 2143,
+   "n": 2144,
    "liqMax": 6096078,
-   "liq": 2479782,
-   "neg": 0.54
+   "liq": 2448891,
+   "neg": 0.524
   },
   {
    "t": "RBRY11",
    "nome": "PATRIA CREDITO FII",
    "classe": "fii",
    "i0": 2319,
-   "n": 1887,
+   "n": 1888,
    "liqMax": 6149118,
-   "liq": 4438237,
-   "neg": 1.0
+   "liq": 4372010,
+   "neg": 0.984
   },
   {
    "t": "RBVA11",
    "nome": "RIO BRAVO RENDA VAREJO FII DE RESPONSABILIDADE LIMITADA",
    "classe": "fii",
    "i0": 2305,
-   "n": 1901,
+   "n": 1902,
    "liqMax": 3336626,
-   "liq": 2213613,
-   "neg": 1.0,
+   "liq": 2201424,
+   "neg": 0.984,
    "saltos": [
     [
      "2019-06-03",
@@ -3675,20 +3675,20 @@
    "nome": "FUNDO DE INV. IMOBILIÁRIO RIO BRAVO RENDA CORPORATIVA",
    "classe": "fii",
    "i0": 2437,
-   "n": 1769,
+   "n": 1770,
    "liqMax": 2474152,
-   "liq": 871866,
-   "neg": 1.0
+   "liq": 862228,
+   "neg": 0.984
   },
   {
    "t": "RCSL3",
    "nome": "RECRUSUL S.A.",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 22325624,
-   "liq": 240833,
-   "neg": 1.0,
+   "liq": 211831,
+   "neg": 0.984,
    "saltos": [
     [
      "2013-08-08",
@@ -3773,10 +3773,10 @@
    "nome": "RECRUSUL S.A.",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 33978339,
-   "liq": 888281,
-   "neg": 1.0,
+   "liq": 854512,
+   "neg": 0.984,
    "saltos": [
     [
      "2013-09-20",
@@ -3857,20 +3857,20 @@
    "nome": "REDE D'OR SÃO LUIZ S.A.",
    "classe": "acao",
    "i0": 2710,
-   "n": 1496,
+   "n": 1497,
    "liqMax": 374757036,
-   "liq": 321864031,
-   "neg": 1.0
+   "liq": 328744222,
+   "neg": 0.984
   },
   {
    "t": "RECR11",
    "nome": "FII REC RECEBIVEIS IMOBILIARIOS",
    "classe": "fii",
    "i0": 2828,
-   "n": 1378,
+   "n": 1379,
    "liqMax": 8495751,
-   "liq": 4192954,
-   "neg": 1.0,
+   "liq": 4338487,
+   "neg": 0.984,
    "saltos": [
     [
      "2025-11-07",
@@ -3883,50 +3883,50 @@
    "nome": "FUNDO REC RENDA IMOBILIARIA",
    "classe": "fii",
    "i0": 2304,
-   "n": 1902,
+   "n": 1903,
    "liqMax": 3229225,
-   "liq": 312773,
-   "neg": 1.0
+   "liq": 312150,
+   "neg": 0.984
   },
   {
    "t": "RECV3",
    "nome": "PETRORECÔNCAVO S.A.",
    "classe": "acao",
    "i0": 2802,
-   "n": 1404,
+   "n": 1405,
    "liqMax": 91554057,
-   "liq": 23096798,
-   "neg": 1.0
+   "liq": 22887943,
+   "neg": 0.984
   },
   {
    "t": "RENT3",
    "nome": "LOCALIZA RENT A CAR S.A.",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 712077757,
-   "liq": 608022703,
-   "neg": 1.0
+   "liq": 597743491,
+   "neg": 0.984
   },
   {
    "t": "RENT4",
    "nome": "LOCALIZA RENT A CAR S.A.",
    "classe": "acao",
    "i0": 3965,
-   "n": 241,
+   "n": 242,
    "liqMax": 22952436,
-   "liq": 8528664,
-   "neg": 1.0
+   "liq": 8491889,
+   "neg": 0.984
   },
   {
    "t": "RIAA3",
    "nome": "GUARARAPES CONFECCOES S.A.",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 27360506,
-   "liq": 23923108,
-   "neg": 1.0,
+   "liq": 23801349,
+   "neg": 0.984,
    "saltos": [
     [
      "2026-10-26",
@@ -3939,110 +3939,110 @@
    "nome": "ROMI S.A.",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 55470843,
-   "liq": 2276592,
-   "neg": 1.0
+   "liq": 2283200,
+   "neg": 0.984
   },
   {
    "t": "RURA11",
    "nome": "ITAÚ ASSET RURAL FIAGRO RESPONSABILIDADE LIMITADA",
    "classe": "fii",
    "i0": 3012,
-   "n": 1194,
+   "n": 1195,
    "liqMax": 5484484,
-   "liq": 2758476,
-   "neg": 1.0
+   "liq": 2722299,
+   "neg": 0.984
   },
   {
    "t": "RVDI11",
    "nome": "Investo market neutral",
    "classe": "etf",
    "i0": 4142,
-   "n": 64,
+   "n": 65,
    "liqMax": 2247850,
-   "liq": 2247850,
-   "neg": 1.0
+   "liq": 2247769,
+   "neg": 0.984
   },
   {
    "t": "RZAG11",
    "nome": "FIAGRO RIZA AGRO IMOBILIÁRIO",
    "classe": "fii",
    "i0": 2914,
-   "n": 1292,
+   "n": 1293,
    "liqMax": 2850375,
-   "liq": 1153138,
-   "neg": 1.0
+   "liq": 1127937,
+   "neg": 0.984
   },
   {
    "t": "RZAK11",
    "nome": "RIZA AKIN FII RL",
    "classe": "fii",
    "i0": 3487,
-   "n": 719,
+   "n": 720,
    "liqMax": 2942524,
-   "liq": 1405597,
-   "neg": 1.0
+   "liq": 1412157,
+   "neg": 0.984
   },
   {
    "t": "RZTR11",
    "nome": "FUNDO DE INVESTIMENTO IMOBILIÁRIO RIZA TERRAX",
    "classe": "fii",
    "i0": 3485,
-   "n": 721,
+   "n": 722,
    "liqMax": 5636759,
-   "liq": 4477661,
-   "neg": 1.0
+   "liq": 4462866,
+   "neg": 0.984
   },
   {
    "t": "SANB11",
    "nome": "BCO SANTANDER (BRASIL) S.A.",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 164695020,
-   "liq": 130209075,
-   "neg": 1.0
+   "liq": 127981248,
+   "neg": 0.984
   },
   {
    "t": "SANB3",
    "nome": "BCO SANTANDER (BRASIL) S.A.",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 6121817,
-   "liq": 2227542,
-   "neg": 1.0
+   "liq": 2168822,
+   "neg": 0.984
   },
   {
    "t": "SANB4",
    "nome": "BCO SANTANDER (BRASIL) S.A.",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 6513919,
-   "liq": 3326416,
-   "neg": 1.0
+   "liq": 3213310,
+   "neg": 0.984
   },
   {
    "t": "SAUD3",
    "nome": "BRADSAÚDE S.A.",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 127088909,
-   "liq": 106161435,
-   "neg": 1.0
+   "liq": 101864454,
+   "neg": 0.984
   },
   {
    "t": "SBFG3",
    "nome": "GRUPO SBF S.A.",
    "classe": "acao",
    "i0": 2296,
-   "n": 1910,
+   "n": 1911,
    "liqMax": 82438706,
-   "liq": 43276008,
-   "neg": 1.0,
+   "liq": 42141827,
+   "neg": 0.984,
    "saltos": [
     [
      "2026-10-26",
@@ -4055,40 +4055,40 @@
    "nome": "CIA SANEAMENTO BASICO EST SAO PAULO",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 781660275,
-   "liq": 719150966,
-   "neg": 1.0
+   "liq": 711426200,
+   "neg": 0.984
   },
   {
    "t": "SEER3",
    "nome": "SER EDUCACIONAL S.A.",
    "classe": "acao",
    "i0": 948,
-   "n": 3258,
+   "n": 3259,
    "liqMax": 33584662,
-   "liq": 13713411,
-   "neg": 1.0
+   "liq": 13281966,
+   "neg": 0.984
   },
   {
    "t": "SHUL4",
    "nome": "SCHULZ S.A.",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 7144103,
-   "liq": 3195368,
-   "neg": 1.0
+   "liq": 3145748,
+   "neg": 0.984
   },
   {
    "t": "SIMH3",
    "nome": "SIMPAR S.A.",
    "classe": "acao",
    "i0": 2651,
-   "n": 1555,
+   "n": 1556,
    "liqMax": 89962354,
-   "liq": 72167851,
-   "neg": 1.0,
+   "liq": 71653033,
+   "neg": 0.984,
    "saltos": [
     [
      "2026-10-26",
@@ -4101,120 +4101,120 @@
    "nome": "SLC AGRICOLA S.A.",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 112185894,
-   "liq": 44188488,
-   "neg": 1.0
+   "liq": 42979542,
+   "neg": 0.984
   },
   {
    "t": "SMAC11",
    "nome": "It Now Small Caps",
    "classe": "etf",
    "i0": 2493,
-   "n": 1713,
+   "n": 1714,
    "liqMax": 35697865,
-   "liq": 4763267,
-   "neg": 1.0
+   "liq": 4734403,
+   "neg": 0.984
   },
   {
    "t": "SMAL11",
    "nome": "iShares Small Cap",
    "classe": "etf",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 939008516,
-   "liq": 780142861,
-   "neg": 1.0
+   "liq": 776280718,
+   "neg": 0.984
   },
   {
    "t": "SMFT3",
    "nome": "SMARTFIT ESCOLA DE GINÁSTICA E DANÇA S.A.",
    "classe": "acao",
    "i0": 2850,
-   "n": 1356,
+   "n": 1357,
    "liqMax": 251123091,
-   "liq": 243954064,
-   "neg": 1.0
+   "liq": 243305142,
+   "neg": 0.984
   },
   {
    "t": "SMTO3",
    "nome": "SAO MARTINHO S.A.",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 82643981,
-   "liq": 36201140,
-   "neg": 1.0
+   "liq": 35382854,
+   "neg": 0.984
   },
   {
    "t": "SNAG11",
    "nome": "SUNO AGRO - FIAGRO - IMOBILIARIO",
    "classe": "fii",
    "i0": 3117,
-   "n": 1089,
+   "n": 1090,
    "liqMax": 2563208,
-   "liq": 2228607,
-   "neg": 1.0
+   "liq": 2205376,
+   "neg": 0.984
   },
   {
    "t": "SNCI11",
    "nome": "SUNO CRI FII RL",
    "classe": "fii",
    "i0": 2998,
-   "n": 1208,
+   "n": 1209,
    "liqMax": 2885705,
-   "liq": 378290,
-   "neg": 1.0
+   "liq": 376271,
+   "neg": 0.984
   },
   {
    "t": "SNEL11",
    "nome": "FUNDO DE INVESTIMENTO IMOBILIÁRIO SUNO ENERGIAS LIMPAS",
    "classe": "fii",
    "i0": 3455,
-   "n": 751,
-   "liqMax": 10476035,
-   "liq": 10439517,
-   "neg": 1.0
+   "n": 752,
+   "liqMax": 10476587,
+   "liq": 10387560,
+   "neg": 0.984
   },
   {
    "t": "SOJA3",
    "nome": "BOA SAFRA SEMENTES S.A.",
    "classe": "acao",
    "i0": 2799,
-   "n": 1407,
+   "n": 1408,
    "liqMax": 14758898,
-   "liq": 6335404,
-   "neg": 1.0
+   "liq": 6255953,
+   "neg": 0.984
   },
   {
    "t": "SOLH11",
    "nome": "Hashdex solana",
    "classe": "etf",
    "i0": 3702,
-   "n": 504,
+   "n": 505,
    "liqMax": 4210556,
-   "liq": 1677522,
-   "neg": 1.0
+   "liq": 1668246,
+   "neg": 0.984
   },
   {
    "t": "SPXB11",
    "nome": "BTG S&P 500",
    "classe": "etf",
    "i0": 2896,
-   "n": 1310,
+   "n": 1311,
    "liqMax": 1860385,
-   "liq": 1369898,
-   "neg": 1.0
+   "liq": 1366080,
+   "neg": 0.984
   },
   {
    "t": "SPXI11",
    "nome": "It Now S&P 500",
    "classe": "etf",
    "i0": 1257,
-   "n": 2949,
+   "n": 2950,
    "liqMax": 32863960,
-   "liq": 19984494,
-   "neg": 1.0,
+   "liq": 19839651,
+   "neg": 0.984,
    "saltos": [
     [
      "2026-01-22",
@@ -4227,60 +4227,60 @@
    "nome": "It Now S&P 500 quanto (sem câmbio)",
    "classe": "etf",
    "i0": 3897,
-   "n": 309,
+   "n": 310,
    "liqMax": 44136108,
-   "liq": 43307127,
-   "neg": 1.0
+   "liq": 42817296,
+   "neg": 0.984
   },
   {
    "t": "SPXS11",
    "nome": "SPX REAL ESTATE FII",
    "classe": "fii",
    "i0": 3118,
-   "n": 1088,
+   "n": 1089,
    "liqMax": 1323338,
-   "liq": 457211,
-   "neg": 1.0
+   "liq": 446212,
+   "neg": 0.984
   },
   {
    "t": "SPYI11",
    "nome": "Buena Vista S&P 500 high income",
    "classe": "etf",
    "i0": 3497,
-   "n": 709,
+   "n": 710,
    "liqMax": 6030311,
-   "liq": 6004385,
-   "neg": 1.0
+   "liq": 5984118,
+   "neg": 0.984
   },
   {
    "t": "SUZB3",
    "nome": "SUZANO S.A.",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 627308381,
-   "liq": 421612210,
-   "neg": 1.0
+   "liq": 419447269,
+   "neg": 0.984
   },
   {
    "t": "SVAL11",
    "nome": "Investo S&P SmallCap 600 value",
    "classe": "etf",
    "i0": 3098,
-   "n": 1108,
+   "n": 1109,
    "liqMax": 1858501,
-   "liq": 544091,
-   "neg": 1.0
+   "liq": 538921,
+   "neg": 0.984
   },
   {
    "t": "SYNE3",
    "nome": "SYN PROP & TECH S.A.",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 19861104,
-   "liq": 1919392,
-   "neg": 1.0,
+   "liq": 1887154,
+   "neg": 0.984,
    "saltos": [
     [
      "2017-08-17",
@@ -4301,40 +4301,40 @@
    "nome": "TRANSMISSORA ALIANÇA DE ENERGIA ELÉTRICA S.A.",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 110969372,
-   "liq": 101422253,
-   "neg": 1.0
+   "liq": 100786479,
+   "neg": 0.984
   },
   {
    "t": "TAEE3",
    "nome": "TRANSMISSORA ALIANÇA DE ENERGIA ELÉTRICA S.A.",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 3067114,
-   "liq": 1938533,
-   "neg": 1.0
+   "liq": 1927050,
+   "neg": 0.984
   },
   {
    "t": "TAEE4",
    "nome": "TRANSMISSORA ALIANÇA DE ENERGIA ELÉTRICA S.A.",
    "classe": "acao",
    "i0": 1818,
-   "n": 2388,
+   "n": 2389,
    "liqMax": 5597279,
-   "liq": 4342899,
-   "neg": 1.0
+   "liq": 4333925,
+   "neg": 0.984
   },
   {
    "t": "TASA3",
    "nome": "TAURUS ARMAS S.A.",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 8660679,
-   "liq": 655751,
-   "neg": 1.0,
+   "liq": 634516,
+   "neg": 0.984,
    "saltos": [
     [
      "2017-07-25",
@@ -4375,10 +4375,10 @@
    "nome": "TAURUS ARMAS S.A.",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 84670101,
-   "liq": 9925325,
-   "neg": 1.0,
+   "liq": 9568506,
+   "neg": 0.984,
    "saltos": [
     [
      "2017-07-25",
@@ -4403,20 +4403,20 @@
    "nome": "It Now NYSE FANG+",
    "classe": "etf",
    "i0": 2797,
-   "n": 1409,
+   "n": 1410,
    "liqMax": 19899847,
-   "liq": 13537399,
-   "neg": 1.0
+   "liq": 13486562,
+   "neg": 0.984
   },
   {
    "t": "TEND3",
    "nome": "CONSTRUTORA TENDA S.A.",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 148155410,
-   "liq": 127880564,
-   "neg": 1.0,
+   "liq": 123396086,
+   "neg": 0.984,
    "saltos": [
     [
      "2017-05-04",
@@ -4429,160 +4429,160 @@
    "nome": "FII TELLUS PROP",
    "classe": "fii",
    "i0": 2556,
-   "n": 1650,
+   "n": 1651,
    "liqMax": 3465906,
-   "liq": 2696354,
-   "neg": 1.0
+   "liq": 1795942,
+   "neg": 0.984
   },
   {
    "t": "TFCO4",
    "nome": "TRACK & FIELD CO S.A.",
    "classe": "acao",
    "i0": 2676,
-   "n": 1530,
+   "n": 1531,
    "liqMax": 19528814,
-   "liq": 16573737,
-   "neg": 1.0
+   "liq": 16239891,
+   "neg": 0.984
   },
   {
    "t": "TGAR11",
    "nome": "FII TG ATIVO REAL",
    "classe": "fii",
    "i0": 1893,
-   "n": 2313,
+   "n": 2314,
    "liqMax": 10951947,
-   "liq": 3510597,
-   "neg": 1.0
+   "liq": 3462061,
+   "neg": 0.984
   },
   {
    "t": "TGMA3",
    "nome": "TEGMA GESTAO LOGISTICA S.A.",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 20445834,
-   "liq": 17196885,
-   "neg": 1.0
+   "liq": 17205451,
+   "neg": 0.984
   },
   {
    "t": "TIMS3",
    "nome": "TIM S.A.",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 188204294,
-   "liq": 181257308,
-   "neg": 1.0
+   "liq": 180164479,
+   "neg": 0.984
   },
   {
    "t": "TJKB11",
    "nome": "TJK RENDA IMOBILIARIA FII - RESPONSABILIDADE LIMITADA",
    "classe": "fii",
    "i0": 3492,
-   "n": 714,
+   "n": 715,
    "liqMax": 1457688,
-   "liq": 647488,
-   "neg": 1.0
+   "liq": 646109,
+   "neg": 0.984
   },
   {
    "t": "TOTS3",
    "nome": "TOTVS S.A.",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 240341431,
-   "liq": 203300792,
-   "neg": 1.0
+   "liq": 198378339,
+   "neg": 0.984
   },
   {
    "t": "TPIS3",
    "nome": "TPI - TRIUNFO PARTICIP. E INVEST. S.A.",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 18918834,
-   "liq": 1366872,
-   "neg": 1.0
+   "liq": 1407532,
+   "neg": 0.984
   },
   {
    "t": "TRBL11",
    "nome": "TELLUS RIO BRAVO RENDA LOGISTICA FII DE RESP LTDA",
    "classe": "fii",
    "i0": 3376,
-   "n": 830,
+   "n": 831,
    "liqMax": 2166807,
-   "liq": 633171,
-   "neg": 1.0
+   "liq": 619131,
+   "neg": 0.984
   },
   {
    "t": "TRIG11",
    "nome": "Trígono Teva mid/small caps",
    "classe": "etf",
    "i0": 2933,
-   "n": 1273,
+   "n": 1274,
    "liqMax": 1741830,
-   "liq": 431814,
-   "neg": 1.0
+   "liq": 431165,
+   "neg": 0.984
   },
   {
    "t": "TRIS3",
    "nome": "TRISUL S.A.",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 30181652,
-   "liq": 2105001,
-   "neg": 1.0
+   "liq": 2067985,
+   "neg": 0.984
   },
   {
    "t": "TRXB11",
    "nome": "TRX REAL ESTATE II FUNDO DE INVESTIMENTO IMOBILIÁRIO - FII",
    "classe": "fii",
    "i0": 3489,
-   "n": 717,
+   "n": 718,
    "liqMax": 19057095,
-   "liq": 19056934,
-   "neg": 0.968
+   "liq": 19056717,
+   "neg": 0.952
   },
   {
    "t": "TRXF11",
    "nome": "TRX REAL ESTATE FUNDO DE INVESTIMENTO IMOBILIÁRIO - FII",
    "classe": "fii",
    "i0": 2487,
-   "n": 1719,
+   "n": 1720,
    "liqMax": 40616191,
-   "liq": 38910556,
-   "neg": 1.0
+   "liq": 37646340,
+   "neg": 0.984
   },
   {
    "t": "TTEN3",
    "nome": "TRÊS TENTOS AGROINDUSTRIAL S/A",
    "classe": "acao",
    "i0": 2852,
-   "n": 1354,
+   "n": 1355,
    "liqMax": 30074288,
-   "liq": 27744703,
-   "neg": 1.0
+   "liq": 27369393,
+   "neg": 0.984
   },
   {
    "t": "TUPY3",
    "nome": "TUPY S.A.",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 36428586,
-   "liq": 24495345,
-   "neg": 1.0
+   "liq": 24537450,
+   "neg": 0.984
   },
   {
    "t": "UGPA3",
    "nome": "ULTRAPAR PARTICIPACOES S.A.",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 426168956,
-   "liq": 385370293,
-   "neg": 1.0,
+   "liq": 376648281,
+   "neg": 0.984,
    "saltos": [
     [
      "2011-03-25",
@@ -4599,90 +4599,90 @@
    "nome": "UNIPAR CARBOCLORO S.A.",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 7159878,
-   "liq": 363580,
-   "neg": 1.0
+   "liq": 355547,
+   "neg": 0.984
   },
   {
    "t": "UNIP6",
    "nome": "UNIPAR CARBOCLORO S.A.",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 45298594,
-   "liq": 17246541,
-   "neg": 1.0
+   "liq": 17101872,
+   "neg": 0.984
   },
   {
    "t": "USDB11",
    "nome": "Renda fixa EUA (em reais)",
    "classe": "etf",
    "i0": 3099,
-   "n": 1107,
+   "n": 1108,
    "liqMax": 2349858,
-   "liq": 2063280,
-   "neg": 1.0
+   "liq": 2055945,
+   "neg": 0.984
   },
   {
    "t": "USIM3",
    "nome": "USINAS SID DE MINAS GERAIS S.A.-USIMINAS",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 27421639,
-   "liq": 4345236,
-   "neg": 1.0
+   "liq": 4221450,
+   "neg": 0.984
   },
   {
    "t": "USIM5",
    "nome": "USINAS SID DE MINAS GERAIS S.A.-USIMINAS",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 450336533,
-   "liq": 81048943,
-   "neg": 1.0
+   "liq": 79365934,
+   "neg": 0.984
   },
   {
    "t": "USTK11",
    "nome": "Investo EUA tecnologia",
    "classe": "etf",
    "i0": 2860,
-   "n": 1346,
+   "n": 1347,
    "liqMax": 2079954,
-   "liq": 289497,
-   "neg": 1.0
+   "liq": 288275,
+   "neg": 0.984
   },
   {
    "t": "UTEC11",
    "nome": "Trend EUA tecnologia",
    "classe": "etf",
    "i0": 3061,
-   "n": 1145,
+   "n": 1146,
    "liqMax": 4127108,
-   "liq": 4127108,
-   "neg": 1.0
+   "liq": 4054656,
+   "neg": 0.984
   },
   {
    "t": "VALE3",
    "nome": "VALE S.A.",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 3017807824,
-   "liq": 1647687020,
-   "neg": 1.0
+   "liq": 1615892445,
+   "neg": 0.984
   },
   {
    "t": "VAMO3",
    "nome": "VAMOS LOCAÇÃO DE CAMINHÕES, MÁQUINAS E EQUIPAMENTOS S.A.",
    "classe": "acao",
    "i0": 2740,
-   "n": 1466,
+   "n": 1467,
    "liqMax": 135570582,
-   "liq": 112427229,
-   "neg": 1.0,
+   "liq": 111493836,
+   "neg": 0.984,
    "saltos": [
     [
      "2026-10-26",
@@ -4695,170 +4695,170 @@
    "nome": "VIBRA ENERGIA S/A",
    "classe": "acao",
    "i0": 2027,
-   "n": 2179,
+   "n": 2180,
    "liqMax": 512811378,
-   "liq": 443292020,
-   "neg": 1.0
+   "liq": 429081296,
+   "neg": 0.984
   },
   {
    "t": "VCJR11",
    "nome": "VECTIS JUROS REAL FUNDO DE INVESTIMENTO IMOBILIÁRIO - FII",
    "classe": "fii",
    "i0": 2490,
-   "n": 1715,
+   "n": 1716,
    "liqMax": 3544886,
-   "liq": 1749447,
-   "neg": 0.54
+   "liq": 1702107,
+   "neg": 0.524
   },
   {
    "t": "VCRA11",
    "nome": "VECTIS DATAGRO CRÉDITO AGRONEGÓCIO FI LTDA",
    "classe": "fii",
    "i0": 3091,
-   "n": 1115,
+   "n": 1116,
    "liqMax": 1632868,
-   "liq": 483651,
-   "neg": 1.0
+   "liq": 478260,
+   "neg": 0.984
   },
   {
    "t": "VGHF11",
    "nome": "VALORA HEDGE FII",
    "classe": "fii",
    "i0": 3490,
-   "n": 716,
+   "n": 717,
    "liqMax": 5747359,
-   "liq": 2573476,
-   "neg": 1.0
+   "liq": 2557809,
+   "neg": 0.984
   },
   {
    "t": "VGIA11",
    "nome": "VALORA CRA FUNDO DE I. NAS C. P. A. - FIAGRO R. LIMITADA",
    "classe": "fii",
    "i0": 2956,
-   "n": 1250,
+   "n": 1251,
    "liqMax": 5246621,
-   "liq": 1623987,
-   "neg": 1.0
+   "liq": 1603385,
+   "neg": 0.984
   },
   {
    "t": "VGIP11",
    "nome": "VALORA CRI FII RL",
    "classe": "fii",
    "i0": 2526,
-   "n": 1680,
+   "n": 1681,
    "liqMax": 4042021,
-   "liq": 2131890,
-   "neg": 1.0
+   "liq": 2143516,
+   "neg": 0.984
   },
   {
    "t": "VGIR11",
    "nome": "VALORA CRI CDI FII",
    "classe": "fii",
    "i0": 2122,
-   "n": 2084,
+   "n": 2085,
    "liqMax": 6134477,
-   "liq": 5505231,
-   "neg": 1.0
+   "liq": 5477853,
+   "neg": 0.984
   },
   {
    "t": "VILG11",
    "nome": "VINCI LOGISTICA FUNDO DE INVESTIMENTO IMOBILIARIO",
    "classe": "fii",
    "i0": 2275,
-   "n": 1931,
+   "n": 1932,
    "liqMax": 7361318,
-   "liq": 3414041,
-   "neg": 1.0
+   "liq": 3383330,
+   "neg": 0.984
   },
   {
    "t": "VINO11",
    "nome": "VINCI OFFICES FUNDO DE INVESTIMENTO IMOBILIÁRIO",
    "classe": "fii",
    "i0": 2451,
-   "n": 1755,
+   "n": 1756,
    "liqMax": 4532249,
-   "liq": 320509,
-   "neg": 1.0
+   "liq": 316762,
+   "neg": 0.984
   },
   {
    "t": "VISC11",
    "nome": "VINCI SHOPPING CENTERS FUNDO DE INVESTIMENTO IMOBILIÁRIO-FII",
    "classe": "fii",
    "i0": 1940,
-   "n": 2266,
+   "n": 2267,
    "liqMax": 12919119,
-   "liq": 8188725,
-   "neg": 1.0
+   "liq": 8132549,
+   "neg": 0.984
   },
   {
    "t": "VITT3",
    "nome": "VITTIA S.A.",
    "classe": "acao",
    "i0": 2886,
-   "n": 1320,
+   "n": 1321,
    "liqMax": 4480330,
-   "liq": 1214655,
-   "neg": 1.0
+   "liq": 1203867,
+   "neg": 0.984
   },
   {
    "t": "VIVA3",
    "nome": "VIVARA PARTICIPAÇÕES S.A.",
    "classe": "acao",
    "i0": 2419,
-   "n": 1787,
+   "n": 1788,
    "liqMax": 136445553,
-   "liq": 88788472,
-   "neg": 1.0
+   "liq": 89073582,
+   "neg": 0.984
   },
   {
    "t": "VIVT3",
    "nome": "TELEFÔNICA BRASIL S.A",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 221149135,
-   "liq": 215754752,
-   "neg": 1.0
+   "liq": 211445294,
+   "neg": 0.984
   },
   {
    "t": "VLID3",
    "nome": "VALID SOLUÇÕES S.A.",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 28694751,
-   "liq": 5109548,
-   "neg": 1.0
+   "liq": 5064165,
+   "neg": 0.984
   },
   {
    "t": "VRTA11",
    "nome": "FATOR VERITA FII",
    "classe": "fii",
    "i0": 1135,
-   "n": 3071,
+   "n": 3072,
    "liqMax": 3967437,
-   "liq": 1884294,
-   "neg": 1.0
+   "liq": 1883706,
+   "neg": 0.984
   },
   {
    "t": "VTRU3",
    "nome": "VITRU EDUCAÇÃO S.A.",
    "classe": "acao",
    "i0": 3575,
-   "n": 631,
+   "n": 632,
    "liqMax": 21615338,
-   "liq": 19943765,
-   "neg": 1.0
+   "liq": 19951371,
+   "neg": 0.984
   },
   {
    "t": "VULC3",
    "nome": "VULCABRAS S.A.",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 43702835,
-   "liq": 31048017,
-   "neg": 1.0,
+   "liq": 30529466,
+   "neg": 0.984,
    "saltos": [
     [
      "2014-10-29",
@@ -4875,100 +4875,100 @@
    "nome": "CM HOSPITALAR S.A",
    "classe": "acao",
    "i0": 2868,
-   "n": 1338,
+   "n": 1339,
    "liqMax": 16390928,
-   "liq": 1325342,
-   "neg": 1.0
+   "liq": 1310071,
+   "neg": 0.984
   },
   {
    "t": "WEGE3",
    "nome": "WEG S.A.",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 645634943,
-   "liq": 584284888,
-   "neg": 1.0
+   "liq": 578989463,
+   "neg": 0.984
   },
   {
    "t": "WIZC3",
    "nome": "WIZ CO PARTICIPAÇÕES E CORRETAGEM DE SEGUROS S.A.",
    "classe": "acao",
    "i0": 1341,
-   "n": 2865,
+   "n": 2866,
    "liqMax": 76772229,
-   "liq": 7520984,
-   "neg": 1.0
+   "liq": 7495265,
+   "neg": 0.984
   },
   {
    "t": "WRLD11",
    "nome": "Investo FTSE global",
    "classe": "etf",
    "i0": 2917,
-   "n": 1289,
+   "n": 1290,
    "liqMax": 13394603,
-   "liq": 12119206,
-   "neg": 1.0
+   "liq": 12025212,
+   "neg": 0.984
   },
   {
    "t": "XBOV11",
    "nome": "Caixa Ibovespa",
    "classe": "etf",
    "i0": 710,
-   "n": 3496,
+   "n": 3497,
    "liqMax": 4871908,
-   "liq": 26706,
-   "neg": 1.0
+   "liq": 26669,
+   "neg": 0.984
   },
   {
    "t": "XINA11",
    "nome": "Trend China",
    "classe": "etf",
    "i0": 2713,
-   "n": 1493,
+   "n": 1494,
    "liqMax": 30384909,
-   "liq": 1864683,
-   "neg": 1.0
+   "liq": 1860399,
+   "neg": 0.984
   },
   {
    "t": "XPCA11",
    "nome": "XP CRÉDITO AGRÍCOLA-FUNDO DE INVESTIMENTO NAS CADEIAS PROD",
    "classe": "fii",
    "i0": 2938,
-   "n": 1268,
+   "n": 1269,
    "liqMax": 2047122,
-   "liq": 573478,
-   "neg": 1.0
+   "liq": 565869,
+   "neg": 0.984
   },
   {
    "t": "XPCI11",
    "nome": "XP CREDITO IMOBILIÁRIO FII",
    "classe": "fii",
    "i0": 2464,
-   "n": 1742,
+   "n": 1743,
    "liqMax": 4458818,
-   "liq": 1789120,
-   "neg": 1.0
+   "liq": 1767240,
+   "neg": 0.984
   },
   {
    "t": "XPLG11",
    "nome": "XP LOG FII RL",
    "classe": "fii",
    "i0": 2577,
-   "n": 1629,
+   "n": 1630,
    "liqMax": 10161734,
-   "liq": 8738243,
-   "neg": 1.0
+   "liq": 7920718,
+   "neg": 0.984
   },
   {
    "t": "XPML11",
    "nome": "XP MALLS FII",
    "classe": "fii",
    "i0": 2577,
-   "n": 1629,
+   "n": 1630,
    "liqMax": 27235730,
-   "liq": 25436161,
-   "neg": 1.0,
+   "liq": 24377680,
+   "neg": 0.984,
    "saltos": [
     [
      "2026-01-14",
@@ -4985,10 +4985,10 @@
    "nome": "XP SELECTION FUNDO DE INVESTIMENTO IMOBILIÁRIO - FII",
    "classe": "fii",
    "i0": 2504,
-   "n": 1702,
+   "n": 1703,
    "liqMax": 1995841,
-   "liq": 404080,
-   "neg": 1.0,
+   "liq": 400295,
+   "neg": 0.984,
    "saltos": [
     [
      "2022-05-06",
@@ -5001,20 +5001,20 @@
    "nome": "Hashdex XRP",
    "classe": "etf",
    "i0": 3897,
-   "n": 309,
+   "n": 310,
    "liqMax": 1398550,
-   "liq": 594506,
-   "neg": 1.0
+   "liq": 554076,
+   "neg": 0.984
   },
   {
    "t": "YDUQ3",
    "nome": "YDUQS PARTICIPACOES S.A.",
    "classe": "acao",
    "i0": 1,
-   "n": 4205,
+   "n": 4206,
    "liqMax": 216440595,
-   "liq": 63045201,
-   "neg": 1.0
+   "liq": 61288105,
+   "neg": 0.984
   }
  ],
  "recusados": {
@@ -5141,12 +5141,12 @@
   },
   "AUAU11": {
    "liqMax": null,
-   "em": "2026-11-21",
+   "em": "2026-12-22",
    "motivo": "sem cotação"
   },
   "AUAU4": {
    "liqMax": null,
-   "em": "2026-11-21",
+   "em": "2026-12-22",
    "motivo": "sem cotação"
   },
   "AURE11": {
@@ -11371,6 +11371,7 @@
   "2026-12-15",
   "2026-12-16",
   "2026-12-17",
-  "2026-12-18"
+  "2026-12-18",
+  "2026-12-21"
  ]
 }
